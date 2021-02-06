@@ -32,7 +32,9 @@ This section contains a simple file browser for selecting and viewing all of you
 **In the middle of this section**
 - **File Browser** - a listview of the .dds, .header, .d3dtx files that are in your directory
 
-There is also a context menu for the middle section (Right-click on this section in the application)
+![ui-guide5](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/ui-guide5.png)
+
+**There is also a context menu for the middle section** (Right-click on this section in the application)
 - **Refresh** - simply refreshes the Listview in case there are any changes and the application doesn't update the interface.
 - **Open Folder** - opens the directory you have open in File Explorer
 
