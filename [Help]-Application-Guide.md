@@ -6,6 +6,8 @@ This page is meant to help inform and guide users as to how this application wor
 
 ## Top Menu Bar
 
+![ui-guide0](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/ui-guide0.png)
+
 Not much to see in the top bar of the application. 
 
 **On the top left of the application menu bar is**
@@ -17,6 +19,8 @@ Not much to see in the top bar of the application.
 - **Help Button** - for getting help with the application. (Clicking this button will open your default web browser and will lead you to the main help pages for this application.)
 
 ## Textures Directory
+
+![ui-guide1](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/ui-guide1.png)
 
 This section contains a simple file browser for selecting and viewing all of your texture files.
 
@@ -39,9 +43,13 @@ There is also a context menu for the middle section (Right-click on this section
 
 ## Output Section
 
+![ui-guide2](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/ui-guide2.png)
+
 This section contains an Output in which information is written during the conversion process.
 
 ## DDS Image Preview
+
+![ui-guide3](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/ui-guide3.png)
 
 This section contains an image viewer for viewing DDS textures. It's worth noting that this only displays .DDS images, not D3DTX images (hence the name DDS Image Preview).
 
@@ -54,6 +62,8 @@ This section contains an image viewer for viewing DDS textures. It's worth notin
 
 ## Image Properties
 
+![ui-guide4](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/ui-guide4.png)
+
 This section contains and shows the properties of an image when it's selected from the Listview in the Textures Directory section
 
 **Properties that will be displayed**
@@ -61,7 +71,7 @@ This section contains and shows the properties of an image when it's selected fr
 - **Pixel Width** - the image resolution in width. (of the largest mipmap, or also known as the main texture)
 - **Pixel Height**- the image resolution in height. (of the largest mipmap, or also known as the main texture)
 - **DDS Format** - the format of the DDS texture.
-- **Has Mip Maps** - displays true or false depending on if the DDS image has mip maps.
-- **Mip Map Count** - how many mip maps are in the image.
+- **Has Mip Maps** - displays true or false depending on if the DDS image has mipmaps.
+- **Mip Map Count** - how many mipmaps are in the image.
 
 And that is all there is to it!
