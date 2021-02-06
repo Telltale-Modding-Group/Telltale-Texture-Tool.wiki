@@ -1,1 +1,1 @@
-![](tutorial-screenshots/install1.png)
+![](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/install1.png)
