@@ -1,6 +1,6 @@
 # Application Guide
 
-This page is meant to help inform and guide users as to how this application works and what are the different UI elements to it. This application is also resizable, and each section can be resized as well to suit your viewing needs.
+This page is meant to help inform and guide users as to how this application works and what are the different UI elements to it. The application window is also resizable, and each section can be scaled as well to suit your viewing needs.
 
 ![Main Thumb](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/mainThumb.png)
 
