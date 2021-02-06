@@ -7,4 +7,6 @@ This is the home page containing all the pages and information about the Texture
 2. [Reporting issues/bugs](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug)
 
 **Tutorials**
-1. How to make a Texture Mod
+1. How to make a Texture Mod (Part 1)
+2. How to make a Texture Mod (Part 2)
+3. Tutorial Conclusion
