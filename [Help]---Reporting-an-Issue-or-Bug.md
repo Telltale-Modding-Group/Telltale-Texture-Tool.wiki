@@ -5,7 +5,8 @@ If you happen to come across a bug, or an issue with the Mod Launcher. Please re
 ***Reporting issues allow you to help us improve the application through increased stability and/or more features.***
 
 ## What to write when putting an issue
-PLEASE write in a detailed and concise manner, explaining what the issue/bug is. 
+
+**PLEASE write in a detailed and concise manner, explaining what the issue/bug is. **
 
 More importantly, you also need to be able to ***reproduce*** the error. You need to be able to reproduce the error that occurs, otherwise, it will be very difficult for us to track down the case in which the error you are receiving happens. If you're able to reproduce it, then be sure to write the clear and concise steps needed to be taken in order for us to recreate the error ourselves and patch it. 
 
