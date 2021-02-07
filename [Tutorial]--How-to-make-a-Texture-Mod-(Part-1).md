@@ -52,15 +52,17 @@ If the texture has mipmap information. **Has Mip Maps** will be displaying True 
 
 ![tut7](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut7.png)
 
-## Step 6/12 - Opening the Texture Directory in File explorer
+## Step 6/12 - Opening the Image in your editing software
 
 Once we have the information noted. To get the texture you can **right-click** on the File Browser in the **Textures Directory** section and click **Open Folder** to open the folder in File Explorer.
 
 ![tut8](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut8.png)
 
-## Step 7/12 - Opening the Image in your editing software (can skip)
+Once you have it open in file explorer you can right click and edit this image in the following programs. 
 
-This step can be skipped but for some image editing software, like **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** it will ask for a prompt like this. It's self-explanatory but I'll describe it in a little more detail.
+**[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** or **[Paint.NET](https://www.getpaint.net/)**. 
+
+In the case of this tutorial we are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** but the same steps will apply to Paint.NET. Photoshop will ask for a prompt like this. It's self-explanatory but I'll describe it in a little more detail.
 
 Checking the field here will load the different mipmap levels into **separate layers** in the image editor. You can do this however you need to keep in mind that when you are making changes to one layer you will need to do the same to each different mipmap layer which can get tedious. **For convenience and ease, I recommend leaving this off as we can generate mipmaps from the single texture later when saving, which is the next step.**
 
