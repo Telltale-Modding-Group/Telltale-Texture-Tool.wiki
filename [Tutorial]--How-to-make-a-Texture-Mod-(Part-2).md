@@ -6,6 +6,8 @@
 
 Before we begin, you need to make sure you install **[Telltale Script Editor](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor)** as we will use this to build our mod file. As a plus you can also keep adding to this mod file we create if you want to modify more textures.
 
+In addition, we also recommend you install **[Load Any Level](https://github.com/droyti/LoadAnyLevel)**. This mod makes it easy to iterate and test things in the game much faster if you want to see your changes much quicker. Look under the **Usage** section on the main page to learn how to boot directly to a level.
+
 **Now with that out of the way let's begin.**
 
 ## Step 1/6 - Create a Telltale Script Editor project
