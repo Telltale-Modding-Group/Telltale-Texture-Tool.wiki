@@ -8,13 +8,13 @@ There is a lot of important information that we go over in the prelude, so be su
 
 **Now with that out of the way let's begin.**
 
-## Step 1/13 - Open the application
+## Step 1/12 - Open the application
 
 Fairly straightforward, just open the application.
 
 ![tut1](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut1.png)
 
-## Step 2/13 - Selecting your Texture Folder
+## Step 2/12 - Selecting your Texture Folder
 
 Go to the folder icon and click it to browse for your folder containing your **.d3dtx** textures.
 
@@ -24,7 +24,7 @@ It will open a folder browser, in here navigate and find the folder that contain
 
 ![tut3](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut3.png)
 
-## Step 3/13 - Converting textures to .dds
+## Step 3/12 - Converting textures to .dds
 
 Once you select your folder, the **Textures Directory section** will be populated with your **.d3dtx** files. The next thing to do here is to now convert these **.d3dtx** files into a **.dds** by clicking **Convert To DDS**. 
 
@@ -32,7 +32,7 @@ It's worth mentioning that as of v1.0.0 the application will freeze for a few mo
 
 ![tut4](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut4.png)
 
-## Step 4/13 - Browsing through the .dds textures
+## Step 4/12 - Browsing through the .dds textures
 
 Once the application finishes converting the **.d3dtx** textures, it will remove the original **.d3dtx** textures from the directory and replace them with the extracted **.dds** texture file along with a **.header** file that contains the original d3dtx header **(DO NOT REMOVE THIS FILE)**. 
 
@@ -40,13 +40,11 @@ With this process complete you can now browse through the textures and find whic
 
 ![tut5](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut5.png)
 
-## Step 5/13 - Picking the .dds texture to modify
-
-Once you have picked your **.dds** file to edit, be sure to select it in the application like so, and before we move forward the next step is to look in the **Image Properties** section to know what to keep in mind when saving the texture after modification.
+**Once you have picked your .dds file to edit**, be sure to select it in the application like so, and before we move forward the next step is to look in the **Image Properties** section to know what to keep in mind when saving the texture after modification.
 
 ![tut6](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut6.png)
 
-## Step 6/13 - Noting the Image Properties (IMPORTANT)
+## Step 5/12 - Noting the Image Properties (IMPORTANT)
 
 Look under the **Image Properties** section of the selected image you want to modify and note the information displayed. The **image resolution** needs to remain the same *(this will change in a later update)*. Not only that you need to pay attention most importantly to the **DDS Format**, and **Mip Map** info. 
 
@@ -54,13 +52,13 @@ If the texture has mipmap information. **Has Mip Maps** will be displaying True 
 
 ![tut7](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut7.png)
 
-## Step 7/13 - Opening the Texture Directory in File explorer
+## Step 6/12 - Opening the Texture Directory in File explorer
 
 Once we have the information noted. To get the texture you can **right-click** on the File Browser in the **Textures Directory** section and click **Open Folder** to open the folder in File Explorer.
 
 ![tut8](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut8.png)
 
-## Step 8/13 - Opening the Image in your editing software (can skip)
+## Step 7/12 - Opening the Image in your editing software (can skip)
 
 This step can be skipped but for some image editing software, like **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** it will ask for a prompt like this. It's self-explanatory but I'll describe it in a little more detail.
 
@@ -72,7 +70,7 @@ The same lessons will apply also if you are using **[Paint.NET](https://www.getp
 
 ![tut9](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut9.png)
 
-## Step 9/13 - Saving the modified Image in your editing software (IMPORTANT)
+## Step 8/12 - Saving the modified Image in your editing software (IMPORTANT)
 
 In this case, we are still using **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** but the information I will describe here can be applied to a different image editing software with DDS support.
 
@@ -86,25 +84,25 @@ Minor note: If your application is giving an error indicating that it can't save
 
 ![tut10](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut10.png)
 
-## Step 10/13 - Opening the Texture Mod Tool application and viewing/verifying the texture
+## Step 9/12 - Opening the Texture Mod Tool application and viewing/verifying the texture
 
 Once we have our final modified texture, we will return to the application to view and verify the texture. We can see that the image dimensions are the same, the format is also the same and along with that the texture has mipmaps as well. The mipmap count did grow compared to the original however this is okay, the important thing here is that the image has mipmaps.
 
 ![tut11](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut11.png)
 
-## Step 11/13 - Converting the textures back into a D3DTX format
+## Step 10/12 - Converting the textures back into a D3DTX format
 
 After we finished verifying our texture data and information we can now start the conversion process of putting these back into their native **.d3dtx** format. Simply click the **Convert To D3DTX** button in the **Textures Directory** section.
 
 ![tut12](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut12.png)
 
-## Step 12/13 - Selecting the folder where our D3DTX textures will be stored
+## Step 11/12 - Selecting the folder where our D3DTX textures will be stored
 
 Once we click the **Convert To D3DTX** button in the **Textures Directory** section it will ask you what folder to save the modified textures into. Simply select an empty folder and click **Select Folder**. Once again as of v1.0.0 the application will freeze for a moment as it begins to convert the textures into a **.d3dtx** format.
 
 ![tut13](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut13.png)
 
-## Step 13/13 - Conversion Complete
+## Step 12/12 - Conversion Complete
 
 Once the conversion is complete, the application will automatically open file explorer to the folder in which your modified textures were saved to. In this case, we can see all of our converted textures and I have selected the main texture that I modified.
 
