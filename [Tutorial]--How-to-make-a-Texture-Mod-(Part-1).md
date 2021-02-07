@@ -102,7 +102,7 @@ Once we have our final modified texture, we will return to the application to vi
 
 ### Step 12/14 - Converting the textures back into a D3DTX format
 
-After we finished verifying our texture data and information we can now start the conversion process of putting these back into their native **.d3dtx** format. Simply click the **Convert To D3DTX** button in the **Textures Directory** section. Before doing so it will ask you what folder to save the modified textures into. Simply
+After we finished verifying our texture data and information we can now start the conversion process of putting these back into their native **.d3dtx** format. Simply click the **Convert To D3DTX** button in the **Textures Directory** section.
 
 ![tut12](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut12.png)
 
