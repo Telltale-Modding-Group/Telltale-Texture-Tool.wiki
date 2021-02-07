@@ -8,19 +8,17 @@ Before we begin, you need to make sure you install **[Telltale Script Editor](ht
 
 **Now with that out of the way let's begin.**
 
-## Step 1/7 - Open the application
+## Step 1/6 - Create a Telltale Script Editor project
 
-Fairly straightforward, just open the application.
+Open the Telltale Script Editor.
 
 ![tse1](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse1.png)
-
-## Step 2/7 - Create a Telltale Script Editor project
 
 Navigate to **File** and click **New Project**. It will ask for you to define where you want your **project folder** to be. After defining a project path it will then ask you for a **project name** and who the **author** is (obviously you!).
 
 ![tse2](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse2.png)
 
-## Step 3/7 - Opening a .ttarch2 game archive
+## Step 2/6 - Opening a .ttarch2 game archive
 
 Once we have created our project you should see something similar to what is shown below.
 
@@ -30,7 +28,7 @@ The next step now is to open a **.ttarch2** archive. Go under **File > Open > .T
 
 ![tse4](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse4.png)
 
-## Step 4/7 - Selecting a _txmesh .ttarch2 archive
+## Step 3/6 - Selecting a _txmesh .ttarch2 archive
 
 Since we are working with **The Walking Dead Definitive Edition** we will navigate to the main game directory, and into the **Archives** folder. In this folder, you will select a **.ttarch2** archive with the suffix **_txmesh**. 
 
@@ -38,7 +36,7 @@ A **_txmesh** archive means that this archive contains textures and meshes. Wort
 
 ![tse5](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse5.png)
 
-## Step 5/7 - Adding in the modified .d3dtx texture
+## Step 4/6 - Adding in the modified .d3dtx texture
 
 Once you have opened a **_txmesh** archive you should see the folder appear in the **project hierarchy view**.
 
@@ -52,7 +50,7 @@ Open the folder and then move or copy your modified **.d3dtx** and paste it into
 
 ![tse8](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse8.png)
 
-## Step 6/7 - Building the Mod
+## Step 5/6 - Building the Mod
 
 Once you have done step 5, return to the application and you should see the texture appear in the **project hierarchy view** in that folder. The next step now is to build the project into a mod by navigating to **Project > Build**. 
 
@@ -64,7 +62,7 @@ Assuming you've followed the steps, the editor will build the Mod into a Builds 
 
 ![tse10](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse10.png)
 
-## Step 7/7 - Installing
+## Step 6/6 - Installing
 
 Once again, this can vary depending on how you wish to go. You can either install the mod manually by opening the zip file and dumping ALL of its contents into the game's Archives directory as illustrated below.
 
