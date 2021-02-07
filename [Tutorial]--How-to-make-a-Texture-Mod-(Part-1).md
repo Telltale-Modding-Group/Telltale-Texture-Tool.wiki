@@ -2,7 +2,9 @@
 
 **Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** **Yes, a lot to read and seemingly a lot of steps but it's not hard, trust me. I just detailed each step as much as I could.**
 
-## Please Read (A lot to read but it's the only this big chunk of reading to go through)
+## Please Read
+
+### A lot to read but it's the only this big chunk of reading to go through before we begin.
 
 **This first part of the tutorial is for using the application and extracting/editing/converting the textures.** The second part of this tutorial is getting these textures working in-game and getting a mod file ready for distribution. **It's worth noting that before we begin, you must have your extracted .d3dtx textures ready. (NOT .dds textures, .d3dtx textures)**
 
