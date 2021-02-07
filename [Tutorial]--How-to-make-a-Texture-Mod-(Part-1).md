@@ -58,7 +58,7 @@ Once we have the information noted. To get the texture you can **right-click** o
 
 Once you have it open in file explorer you can right click and edit this image in the following programs. 
 
-**[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** or **[Paint.NET](https://www.getpaint.net/)**. 
+### **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** or **[Paint.NET](https://www.getpaint.net/)**. 
 
 In the case of this tutorial we are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** but the same steps will apply to Paint.NET. Photoshop will ask for a prompt like this. It's self-explanatory but I'll describe it in a little more detail.
 
