@@ -60,15 +60,13 @@ Once you have it open in file explorer you can right click and edit this image i
 
 ### **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** or **[Paint.NET](https://www.getpaint.net/)**. 
 
-In the case of this tutorial we are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** but the same steps will apply to Paint.NET. Photoshop will ask for a prompt like this. It's self-explanatory but I'll describe it in a little more detail.
+In the case of this tutorial we are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** but the same steps will apply to **[Paint.NET](https://www.getpaint.net/)**. **[Photoshop](https://www.adobe.com/products/photoshop.html)** will ask for a prompt like this. It's self-explanatory but I'll describe it in a little more detail.
 
 ![tut9](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut9.png)
 
 Checking the field here will load the different mipmap levels into **separate layers** in the image editor. You can do this however you need to keep in mind that when you are making changes to one layer you will need to do the same to each different mipmap layer which can get tedious. **For convenience and ease, I recommend leaving this off as we can generate mipmaps from the single texture later when saving, which is the next step.**
 
-The same lessons will apply also if you are using **[Paint.NET](https://www.getpaint.net/)**.
-
-**Note:** if you are editing an alpha texture it will ask if you want to load it in the alpha channel. Leave this off as the alpha channel will just be read as transparency in photoshop.
+**Note:** if you are editing an alpha texture it will ask if you want to load it in the alpha channel. **Leave this off** as the alpha channel will just be read as transparency by default in **[Photoshop](https://www.adobe.com/products/photoshop.html)**.
 
 ## Step 6/9 - Saving the modified Image in your editing software (IMPORTANT)
 
