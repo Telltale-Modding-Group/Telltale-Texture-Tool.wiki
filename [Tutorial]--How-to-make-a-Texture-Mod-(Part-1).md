@@ -6,7 +6,7 @@
 
 ### A lot to read but it's the only this big chunk of reading to go through before we begin.
 
-**This first part of the tutorial is for using the application and extracting/editing/converting the textures.** The second part of this tutorial is getting these textures working in-game and getting a mod file ready for distribution. **It's worth noting that before we begin, you must have your extracted .d3dtx textures ready. (NOT .dds textures, .d3dtx textures)**
+**This first part of the tutorial is for using the application and extracting/editing/converting the textures.** The [second part](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2)) of this tutorial is getting these textures working in-game and getting a mod file ready for distribution. **It's worth noting that before we begin, you must have your extracted .d3dtx textures ready. (NOT .dds textures, .d3dtx textures)**
 
 **The reason for this** is that when exporting a texture from applications such as **[Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer)** or even **[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)** as a **.dds** or a different image format (like .png or even .jpeg) **is that the original header data from the d3dtx is discarded.** 
 
