@@ -1,8 +1,6 @@
 # How to make a Texture Mod (Prelude)
 
-**Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** **Yes, a lot to read but it's not hard, trust me. I just detailed a lot of information in here just to answer and hopefully answer any common questions.**
-
-### A lot to read but it's the only this big chunk of reading to go through before we begin.
+**Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** **This is the prelude to the tutorial before we begin, and it's a lot to read but it's not hard, trust me. I just detailed a lot of information in here just to answer and hopefully answer any common questions one might have.**
 
 **This [first part](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-1)) of the tutorial is for using the application and extracting/editing/converting the textures. The [second part](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2)) of this tutorial is getting these textures working in-game and getting a mod file ready for distribution. It's worth noting that before we begin, you must have your extracted .d3dtx textures ready. (NOT .dds textures, .d3dtx textures)**
 
@@ -19,3 +17,5 @@
 **It's also recommended that you have an image editor ready to use.** If you are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** *(which I use)*, you need to install **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** to read/edit/save .dds textures. If you don't have Photoshop you can use **[Paint.NET](https://www.getpaint.net/)** which is a **free** image editing software with DDS support. I don't recommend GIMP as the built-in DDS plugin doesn't support the newer DDS files that this converter spits out and seems to break very easily. **[Paint.NET](https://www.getpaint.net/)** is a great alternative.
 
 **Critical Note:** Once again it's very important to mention that a lot of **.d3dtx** textures have **[Mip Maps](http://archive.gamedev.net/archive/reference/programming/features/dxmipmap/mipmaps.gif)**, mipmaps are basically lower resolution textures that are embedded in the file and are used at a distance in the game engine to prevent [aliasing and artifacts](https://gdbooks.gitbooks.io/legacyopengl/content/Chapter7/mip1.png). **This is critical and important to keep in mind when saving these textures. The formats as well must be the same and cannot change.** Luckily this information is revealed to the user when extracting/converting the textures using this tool so you'll know when a specific texture needs to be in a specific format or requires mipmaps.
+
+# [Click here to Proceed to Part 1 of Making a Texture Mod](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-1))
