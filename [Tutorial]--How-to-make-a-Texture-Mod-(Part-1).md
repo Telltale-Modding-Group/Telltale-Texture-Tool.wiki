@@ -70,7 +70,7 @@ Checking the field here will load the different mipmap levels into **separate la
 
 ## Step 6/9 - Saving the modified Image in your editing software (IMPORTANT)
 
-In this case, we are still using **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** but the information I will describe here can be applied to a different image editing software with DDS support.
+**In this case, we are still using [Photoshop](https://www.adobe.com/products/photoshop.html) with [this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html) but the information I will describe here can be applied to a different image editing software with DDS support.**
 
 Worth noting here that the modified image here is the same resolution as the original.
 
