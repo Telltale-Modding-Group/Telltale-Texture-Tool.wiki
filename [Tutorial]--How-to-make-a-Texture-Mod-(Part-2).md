@@ -26,13 +26,13 @@ Once we have created our project you should see something similar to what is sho
 
 ![tse3](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse3.png)
 
-The next step now is to open a .ttarch2 archive. Go under **File > Open > .TTARCH2 Archive**. This will open a file browser, you need to navigate to your games archives folder.
+The next step now is to open a **.ttarch2** archive. Go under **File > Open > .TTARCH2 Archive**. This will open a file browser, you need to navigate to your games archives folder.
 
 ![tse4](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse4.png)
 
 ## Step 4/7 - Selecting a _txmesh .ttarch2 archive
 
-Since we are working with **The Walking Dead Definitive Edition** we will navigate to the main game directory, and into the **Archives** folder. In this folder, you will select a .ttarch2 archive with the suffix **_txmesh**. 
+Since we are working with **The Walking Dead Definitive Edition** we will navigate to the main game directory, and into the **Archives** folder. In this folder, you will select a **.ttarch2** archive with the suffix **_txmesh**. 
 
 A **_txmesh** archive means that this archive contains textures and meshes. Worth noting that each episode has a different **_txmesh** archive. If you wish to open multiple **_txmesh** archives and do a big texture mod your free to do so, but since this is a tutorial we will keep it simple. In this case, I am selecting the **_txmesh** archive for TWD Season 2 Episode 1.
 
@@ -48,7 +48,7 @@ Open the project directory in File Explorer and navigate to the extracted folder
 
 ![tse7](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse7.png)
 
-Open the folder and then move or copy your modified .d3dtx and paste it into the folder.
+Open the folder and then move or copy your modified **.d3dtx** and paste it into the folder.
 
 ![tse8](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse8.png)
 
@@ -58,7 +58,7 @@ Once you have done this, return to the application and you should see the textur
 
 The next step now is to build the project into a mod by navigating to **Project > Build**. 
 
-**(OPTIONAL READING)** Worth noting there is also an option to **Build and Run**. This isn't required but it's a useful feature of the editor if you want to be able to iterate on this mod fast. It will ask for you to specify where your game executable is and then it will build the project and automatically integrate the mod into the game files. It will remember the game executable location every time you do this process in the editor, however closing or restarting the application will require you to select the game executable again.
+**(OPTIONAL READING)** Worth noting there is also an option to **Build and Run**. This isn't required but it's a useful feature of the editor if you want to be able to iterate on this mod fast. It will ask for you to specify where your game executable is and then it will build the project, automatically integrate the mod into the game files, and launch the game for you. It will remember the game executable location every time you do this process in the editor, however closing or restarting the application will require you to select the game executable again.
 
 ![tse9](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse9.png)
 
