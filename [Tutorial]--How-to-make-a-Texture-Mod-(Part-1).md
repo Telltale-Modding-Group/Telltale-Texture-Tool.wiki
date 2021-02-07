@@ -10,7 +10,7 @@ When converting with this tool, the original **.d3dtx** header data is kept in a
 
 **With that said**, you can still extract the textures using **[Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer)** or **[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)** but the **RAW .d3dtx must be extracted**, do not convert/save as a different image format.
 
-**It's also recommended that you have an image editor ready to use.** If you are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** *(which I use)*, you need to install **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** to read/edit/save .dds textures. If you don't have Photoshop you can use **[GIMP](https://www.gimp.org/)** which is a **free** image editing software. DDS support for **[2.10.10](https://www.gimp.org/news/2019/04/07/gimp-2-10-10-released/)** and above are native to the application. However, if you are on an older version you will need to install a plugin.
+**It's also recommended that you have an image editor ready to use.** If you are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** *(which I use)*, you need to install **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** to read/edit/save .dds textures. If you don't have Photoshop you can use **[Paint.NET](https://www.getpaint.net/)** which is a **free** image editing software. DDS support. I don't recommend GIMP as the built-in DDS plugin doesn't seem to support the DDS files that this converter spits out.
 
 **Critical Note:** Once again it's very important to mention that a lot of **.d3dtx** textures have **[Mip Maps](http://archive.gamedev.net/archive/reference/programming/features/dxmipmap/mipmaps.gif)**, mipmaps are basically lower resolution textures that are embedded in the file and are used at a distance in the game engine to prevent aliasing and artifacts. **This is critical and important to keep in mind when saving these textures. The formats as well must be the same and cannot change.** Luckily this information is revealed to the user when extracting/converting the textures using this tool so you'll know when a specific texture needs to be in a specific format or requires mipmaps.
 
@@ -75,6 +75,8 @@ Once we have the information noted. To get the texture you can **right-click** o
 This step can be skipped but for some image editing software, like **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** it will ask for a prompt like this. It's self-explanatory but I'll describe it in a little more detail.
 
 Checking the field here will load the different mipmap levels into **separate layers** in the image editor. You can do this however you need to keep in mind that when you are making changes to one layer you will need to do the same to each different mipmap layer which can get tedious. **For convenience and ease, I recommend leaving this off as we can generate mipmaps from the single texture later when saving, which is the next step.**
+
+The same lessons will apply also if you are using **[Paint.NET](https://www.getpaint.net/)**.
 
 **Note:** if you are editing an alpha texture it will ask if you want to load it in the alpha channel. Leave this off as the alpha channel will just be read as transparency in photoshop.
 
