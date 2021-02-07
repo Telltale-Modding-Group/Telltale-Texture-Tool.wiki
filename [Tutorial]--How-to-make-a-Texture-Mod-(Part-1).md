@@ -10,7 +10,7 @@
 
 **The reason for this** is that when exporting a texture from applications such as **[Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer)** or even **[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)** as a **.dds** or a different image format (like .png or even .jpeg) **is that the original header data from the d3dtx is discarded.** 
 
-When converting with this tool, the original **.d3dtx** header data is kept in a **.header** file. When converting the **.dds** back to a **.d3dtx** this **.header** file that the tool generates is used/modified to convert the **.dds** texture back into the native **.d3dtx** format.
+**When converting with this tool** (versus the other tools), the original **.d3dtx** header data is kept in a **.header** file. So when converting the **.dds** back to the original **.d3dtx** format this **.header** file that the tool generates is used/modified and merged back with the **.dds** texture to create the native **.d3dtx** format that the engine uses.
 
 **With that said**, you can still extract the textures using **[Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer)** or **[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)** but the **RAW .d3dtx must be extracted**, do not convert/save as a different image format.
 
