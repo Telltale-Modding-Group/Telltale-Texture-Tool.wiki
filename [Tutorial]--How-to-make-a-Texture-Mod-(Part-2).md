@@ -32,7 +32,9 @@ The next step now is to open a .ttarch2 archive. Go under **File > Open > .TTARC
 
 ## Step 4/7 - Selecting a _txmesh .ttarch2 archive
 
-Since we are working with **The Walking Dead Definitive Edition** we will navigate to the main game directory, opening the **Archives** folder, and selecting a .ttarch2 archive with the suffix **_txmesh**. A **_txmesh** archive means that this archive contains textures and meshes. Worth noting that each episode has a different **_txmesh** archive. If you wish to open multiple **_txmesh** archives and do a big texture mod your free to do so, but since this is a tutorial we will keep it simple. In this case I am selecting the **_txmesh** archive for TWD Season 2 Episode 1.
+Since we are working with **The Walking Dead Definitive Edition** we will navigate to the main game directory, and into the **Archives** folder. In this folder, you will select a .ttarch2 archive with the suffix **_txmesh**. 
+
+A **_txmesh** archive means that this archive contains textures and meshes. Worth noting that each episode has a different **_txmesh** archive. If you wish to open multiple **_txmesh** archives and do a big texture mod your free to do so, but since this is a tutorial we will keep it simple. In this case, I am selecting the **_txmesh** archive for TWD Season 2 Episode 1.
 
 ![tse5](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse5.png)
 
