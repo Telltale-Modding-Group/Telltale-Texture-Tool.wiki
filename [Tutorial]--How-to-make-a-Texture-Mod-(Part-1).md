@@ -2,11 +2,11 @@
 
 **Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** **Yes, a lot to read and seemingly a lot of steps but it's not hard, trust me. I just detailed each step as much as I could.**
 
-**This first part of the tutorial is for using the application and extracting/editing/converting the textures.** The second part of this tutorial is getting these textures working in-game and getting a mod file ready for distribution. **It's worth noting that before we begin, you must have your extracted .d3dtx textures ready. NOT .dds textures, .d3dtx textures.**
+**This first part of the tutorial is for using the application and extracting/editing/converting the textures.** The second part of this tutorial is getting these textures working in-game and getting a mod file ready for distribution. **It's worth noting that before we begin, you must have your extracted .d3dtx textures ready. (NOT .dds textures, .d3dtx textures)**
 
-**The reason for this** is that when exporting a texture from applications such as [Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer) or even [ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext) as a .dds or a different image format (like .png or even .jpeg) is that the original header data from the d3dtx is discarded. 
+**The reason for this** is that when exporting a texture from applications such as [Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer) or even [ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext) as a **.dds** or a different image format (like .png or even .jpeg) is that the original header data from the d3dtx is discarded. 
 
-When converting with this tool, the original d3dtx header data is kept in a .header file. When converting the .dds back to a .d3dtx this .header file that the tool generates is used/modified to convert the .dds texture back into the native .d3dtx format.
+When converting with this tool, the original d3dtx header data is kept in a **.header** file. When converting the **.dds** back to a **.d3dtx** this **.header** file that the tool generates is used/modified to convert the **.dds** texture back into the native **.d3dtx** format with some necessary modifications.
 
 **With that said**, you can still extract the textures using **[Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer)** or **[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)** but the **RAW .d3dtx must be extracted**, do not convert/save as a different image format.
 
