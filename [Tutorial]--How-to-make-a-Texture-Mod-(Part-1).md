@@ -30,7 +30,7 @@ Go to the folder icon and click it to browse for your folder containing your **.
 
 ### Step 3/14 - Select your Texture Folder
 
-Go through file explorer and find the folder that contains your d3dtx textures. Worth mentioning you can just have 1 single .d3dtx file in there, or multiple. Once your folder is selected in the browser, just click **Select Folder**.
+Go through file explorer and find the folder that contains your **.d3dtx** textures. Worth mentioning you can just have a single **.d3dtx** file in there or multiple. Once your folder is selected in the browser, just click **Select Folder**.
 
 ![tut3](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut3.png)
 
