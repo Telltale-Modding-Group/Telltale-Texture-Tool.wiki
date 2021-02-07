@@ -52,11 +52,9 @@ Open the folder and then move or copy your modified **.d3dtx** and paste it into
 
 ![tse8](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tse8.png)
 
-Once you have done this, return to the application and you should see the texture appear in the **project hierarchy view** in that folder.
-
 ## Step 6/7 - Building the Mod
 
-The next step now is to build the project into a mod by navigating to **Project > Build**. 
+Once you have done step 5, return to the application and you should see the texture appear in the **project hierarchy view** in that folder. The next step now is to build the project into a mod by navigating to **Project > Build**. 
 
 **(OPTIONAL READING)** Worth noting there is also an option to **Build and Run**. This isn't required but it's a useful feature of the editor if you want to be able to iterate on this mod fast. It will ask for you to specify where your game executable is and then it will build the project, automatically integrate the mod into the game files, and launch the game for you. It will remember the game executable location every time you do this process in the editor, however closing or restarting the application will require you to select the game executable again.
 
