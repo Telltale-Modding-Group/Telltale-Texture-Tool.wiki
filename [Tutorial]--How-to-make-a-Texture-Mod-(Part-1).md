@@ -36,7 +36,7 @@ It's worth mentioning that as of v1.0.0 the application will freeze for a few mo
 
 Once the application finishes converting the **.d3dtx** textures, it will remove the original **.d3dtx** textures from the directory and replace them with the extracted **.dds** texture file along with a **.header** file that contains the original d3dtx header **(DO NOT REMOVE THIS FILE)**. 
 
-With this process complete you can now browse through the textures and find which one you want to modify.
+**With this process complete you can now browse through the textures and find which one you want to modify.**
 
 ![tut5](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut5.png)
 
