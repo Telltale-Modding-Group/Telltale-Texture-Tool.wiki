@@ -2,7 +2,7 @@
 
 **Welcome to the second part of making a texture mod for** ***The Walking Dead Definitive Edition!*** **Yes, a lot to read and seemingly a lot of steps but it's not hard, trust me. I just detailed each step as much as I could.**
 
-The first part of the tutorial is for using the application and extracting/editing/converting the textures. **The second part of this tutorial is now getting these textures working in-game and getting a mod file ready for distribution.**
+**The second part of this tutorial is now getting these textures working in-game and getting a mod file ready for distribution.**
 
 **Before we begin, you need to make sure you install [Telltale Script Editor](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor)** as we will use this to build our mod file. As a plus you can also keep adding to this mod project we create if you want to modify more textures.
 
