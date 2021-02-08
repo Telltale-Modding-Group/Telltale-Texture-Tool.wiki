@@ -2,6 +2,8 @@
 
 **Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** **Yes, a lot to read and seemingly a lot of steps but it's not hard, trust me. I just detailed each step as much as I could.**
 
+**This first part of the tutorial is for using the application and extracting/editing/converting the textures.**
+
 ## [Make sure you read the tutorial prelude before beginning](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Prelude))
 
 There is a lot of important information that we go over in the prelude, so be sure to give it a read and then come back here so we can then get started.
