@@ -1,10 +1,16 @@
 # How to make a Texture Mod (Prelude)
 
-**Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** **This is the prelude to the tutorial before we begin, and it's a lot to read but it's not hard, trust me. I just detailed a lot of information in here just to answer and hopefully answer any common questions one might have.**
+**Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** 
+
+**This is the prelude to the tutorial before we begin, and it's a lot to read but it's not hard, trust me. I just detailed a lot of information in here just to answer and hopefully answer any common questions one might have.**
 
 ### [You can skip to Part 1 here if want to ignore all of this](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-1)) however there are some important things to keep in mind that this prelude goes over.
 
-This **[first part](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-1))** of the tutorial is for using the application and extracting/editing/converting the textures. The **[second part](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2))** of this tutorial is getting these textures working in-game and getting a mod file ready for distribution. **It's worth noting that before we begin, you must have your extracted .d3dtx textures ready. (NOT .dds textures, .d3dtx textures)**
+This **[first part](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-1))** of the tutorial is for using the application and extracting/editing/converting the textures. 
+
+The **[second part](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2))** of this tutorial is getting these textures working in-game and getting a mod file ready for distribution. 
+
+**It's worth noting that before beginning this tutorial series, you must have your extracted .d3dtx textures ready. (NOT .dds textures, .d3dtx textures)** 
 
 **The reason for this** is that when exporting a texture from applications such as **[Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer)** or even **[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)** as a **.dds** or a different image format (like .png or even .jpeg) **is that the original header data from the d3dtx is discarded.** 
 
