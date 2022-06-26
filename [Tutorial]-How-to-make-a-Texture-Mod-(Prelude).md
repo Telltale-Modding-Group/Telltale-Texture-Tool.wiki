@@ -18,11 +18,19 @@ The **[second part](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converte
 
 **With that said**, you can still extract the textures using **[Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer)** or **[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)** but the **RAW .d3dtx must be extracted**, do not convert/save as a different image format.
 
-**It's also worth mentioning that you need to be mindful of the textures you select.** Typically *(unless you are an experienced texture artist)* you would only really need to be modifying the **[diffuse textures](https://www.reallusion.com/iclone/help/iclone3/15_multiple_channel_texture_mapping/types_of_maps.htm)**. **[Diffuse textures](https://www.reallusion.com/iclone/help/iclone3/15_multiple_channel_texture_mapping/types_of_maps.htm)** are just the raw material/model colors and these textures typically have no suffix after them in their file names like _spec, _ink, _detail, _nm, etc. **For example, sk54_lee_head.d3dtx is a diffuse texture, however sk54_lee_head_spec.d3dtx is a specular texture.** These suffixes indicate and deal with other material properties like the **[specularity](https://www.modding-forum.com/guide/17-diffuse-specular-and-normal-maps/)** of a material, the **[normal/bump map](https://en.wikipedia.org/wiki/Normal_mapping)** of the material, or the ink/black lines on a material.
+**It's also worth mentioning that you need to be mindful of the textures you select.** Typically *(unless you are an experienced texture artist)* you would only really need to be modifying the **[diffuse textures](https://www.reallusion.com/iclone/help/iclone3/15_multiple_channel_texture_mapping/types_of_maps.htm)**. 
+
+**[Diffuse textures](https://www.reallusion.com/iclone/help/iclone3/15_multiple_channel_texture_mapping/types_of_maps.htm)** are just the raw material/model colors and these textures typically have no suffix after them in their file names like _spec, _ink, _detail, _nm, etc. **For example, sk54_lee_head.d3dtx is a diffuse texture, however sk54_lee_head_spec.d3dtx is a specular texture.** These suffixes indicate and deal with other material properties like the **[specularity](https://www.modding-forum.com/guide/17-diffuse-specular-and-normal-maps/)** of a material, the **[normal/bump map](https://en.wikipedia.org/wiki/Normal_mapping)** of the material, or the ink/black lines on a material.
 
 **In addition to extraction**, occasionally you may not find the texture you are looking for in the episode _texmesh archive. In the case of the definitive edition, the other place to look for these textures would be the main project archives. For season 1 for example, most of the common textures used are stored in ProjectSeason1_texmesh.ttarch2 archive.
 
-**It's also recommended that you have an image editor ready to use.** If you are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** *(which I use)*, you need to install **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** to read/edit/save .dds textures. If you don't have Photoshop you can use **[Paint.NET](https://www.getpaint.net/)** which is a **free** image editing software with DDS support. I don't recommend GIMP as the built-in DDS plugin doesn't support the newer DDS files that this converter spits out and seems to break very easily. **[Paint.NET](https://www.getpaint.net/)** is a great alternative.
+**It's also recommended that you have an image editor ready to use.** 
+
+If you are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** *(which I use)*, you need to install **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** to read/edit/save .dds textures. 
+
+If you don't have Photoshop you can use **[Paint.NET](https://www.getpaint.net/)** which is a **free** image editing software with DDS support. 
+
+I don't recommend GIMP as the built-in DDS plugin doesn't support the newer DDS files that this converter spits out and seems to break very easily. **[Paint.NET](https://www.getpaint.net/)** is a great alternative.
 
 
 ### Critical Note
