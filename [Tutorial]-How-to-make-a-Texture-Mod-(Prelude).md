@@ -36,7 +36,9 @@ I don't recommend GIMP as the built-in DDS plugin doesn't support the newer DDS 
 ### Critical Note
 Once again it's very important to mention that a lot of **.d3dtx** textures have **[Mip Maps](http://archive.gamedev.net/archive/reference/programming/features/dxmipmap/mipmaps.gif)**, mipmaps are basically lower resolution textures that are embedded in the file and are used at a distance in the game engine to prevent **[aliasing and artifacts](https://gdbooks.gitbooks.io/legacyopengl/content/Chapter7/mip1.png)**. 
 
-The **Compression Type** format is also something that you have to keep in mind when modifying/saving these textures. The formats must be the same and cannot change. 
+The **Compression Type** format is also something that you have to keep in mind when modifying/saving these textures. 
+
+The formats must be the same and cannot change. 
 
 **The Texture Mod Tool in the Image Properties section reveals both information about the Compression Type format, and the Mip Maps to the user when extracting/converting the textures using this tool so you'll know when a specific texture needs to be in a specific format or requires mipmaps.**
 
