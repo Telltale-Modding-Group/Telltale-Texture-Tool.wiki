@@ -50,7 +50,7 @@ These are the insides of your file, the code that makes up the image.
 
 Go back to paint.net and save the image as .dds. For this method to work properly the edited .dds must retain the same parameters (compression, mip maps) as the original image. 
 
-_**Compression**_: Make sure to save your .dds image in the same compression you see in HxD (DXT1, DXT5, etc). If the compression is not clear, you might have to do some trial and error, but generally speaking, DXT5 compression is for images with transparency, and DTX1 does not support transparency.
+_**Compression**_: Make sure to save your .dds image in the same compression you see in HxD (DXT1, DXT5, etc). If the compression is not clear, you might have to do some trial and error, but generally speaking, DXT5 compression is for images with transparency, and DXT1 does not support transparency.
 
 _**Mip maps**_: It may not be 100% clear if the original texture had mip maps or not, but generally speaking UI textures usually do not use mip maps, while textures covering 3d objects usually require them.
 
