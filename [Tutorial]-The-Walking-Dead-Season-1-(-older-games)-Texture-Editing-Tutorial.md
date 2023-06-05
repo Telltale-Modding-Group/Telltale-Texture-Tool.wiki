@@ -24,6 +24,7 @@ For this tutorial, we'll load the files for The Walking Dead Season 1 Episode 1,
 After loading the archive, find the texture you want to edit inside the Explorer's window. In this tutorial, we'll be editing Clementine's dress, the texture for which is called "sk56_clementine_body.d3dtx".
 
 ![Screenshot_0](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/assets/20496046/23f03791-c2c5-4d1b-82c5-80312019aadd)
+
 After locating the file, you prepare an empty folder for your mod, then click "Save File - < As is (raw dump)", and save the file into the newly created folder. Then click "Save File - < As dds image" and save the .dds image to the same folder.
 
 ![Screenshot_1](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/assets/20496046/a6c68ddb-9ede-4ca8-83ec-bf78c899103a)
@@ -61,13 +62,19 @@ In older Telltale games textures work as regular .dds files but have a different
 After saving the .dds image in correct size, compression and format, open it up inside the HxD window. Now find the header cut off point in the .dds file and copy all of that data after the header cutoff point in the .d3dtx file (replacing the old data).
 
 For this example, you would need to select and copy everything after the DXT1 line in the .dds file:
+
 ![Screenshot_5](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/assets/20496046/615a6045-1b5c-4897-952c-3055697b34ef)
+
 Then open the .d3dtx files and select everything after the DXT1 line:
+
 ![Screenshot_6](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/assets/20496046/8c7e2e7b-1f8c-4b92-bca2-ce8ac9d06a66)
+
 And then paste the data from the .dds file on top of it. If you did everything correctly, **the file size should not change**. If you get a warning about file size change, then you probably did something incorrectly.
 
 After pasting the data the file will look something like this:
+
 ![Screenshot_7](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/assets/20496046/56fdc0ca-90ca-423d-8958-48f9069b9fb8)
+
 Now click "Save" and the red text will turn black, indicating that the files has been modified. All that's left to do is put the file into the game and check if it works.
 
 **Step 5 - Put the file back into the game**
