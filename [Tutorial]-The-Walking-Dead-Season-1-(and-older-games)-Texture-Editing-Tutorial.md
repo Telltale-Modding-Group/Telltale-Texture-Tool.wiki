@@ -9,7 +9,7 @@ This method does **not** work for titles released after The Walking Dead Season 
 
 If you want to make a texture mod for The Walking Dead: The Telltale Definitive Series, you should use [Texture Mod Tool](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter).
 
-Required items:
+_**Required items:**_
 
 1) The Walking Dead Season 1 (or another game you want to make a mod for)
 2) [HxD](https://mh-nexus.de/en/hxd/) (or a different HEX editor of your choice)
