@@ -56,7 +56,7 @@ _**Mip maps**_: It may not be 100% clear if the original texture had mip maps or
 
 ![Screenshot_4](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/assets/20496046/c36120a7-fb1c-4f6a-adfd-c92bab41f21b)
 
-**Step 4 - Replace the original texture though HEX editing**
+**Step 4 - Replace the original texture through HEX editing**
 
 In older Telltale games textures work as regular .dds files but have a different header. In order to put out texture back into the game, we must replace the texture data inside the original .d3dtx file with our own.
 
