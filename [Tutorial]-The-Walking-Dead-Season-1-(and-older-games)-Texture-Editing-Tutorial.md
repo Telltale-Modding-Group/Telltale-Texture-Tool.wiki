@@ -1,4 +1,4 @@
-**The Walking Dead Season 1 (+older games) Texture Editing Tutorial**
+**The Walking Dead Season 1 (+older Telltale games) Texture Editing Tutorial**
 
 _Same tutorial in Google Docs form: https://docs.google.com/document/d/1QmCCRsDoHevPdqYq9J_uhm-VLfzhierTen44tnOacbk/_
 _Tutorial archive: https://web.archive.org/web/20230606011720/https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D-The-Walking-Dead-Season-1-%28and-older-games%29-Texture-Editing-Tutorial_
