@@ -1,7 +1,7 @@
 **The Walking Dead Season 1 (+older games) Texture Editing Tutorial**
 
 _Same tutorial in Google Docs form: https://docs.google.com/document/d/1QmCCRsDoHevPdqYq9J_uhm-VLfzhierTen44tnOacbk/_
-_Tutorial archive: https://web.archive.org/web/20230605190040/https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D-The-Walking-Dead-Season-1-%28and-older-games%29-Texture-Editing-Tutorial_
+_Tutorial archive: https://web.archive.org/web/20230606011720/https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D-The-Walking-Dead-Season-1-%28and-older-games%29-Texture-Editing-Tutorial_
 
 This tutorial will explain how to edit textures (.d3dtx files) in older Telltale games. This tutorial will use The Walking Dead Season 1 (2012) as an example. Editing textures for titles older than The Walking Dead Season 1 should work similarly but may have slight differences.
 
