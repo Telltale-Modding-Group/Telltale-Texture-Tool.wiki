@@ -13,7 +13,7 @@ This is the home page containing all sections with information regarding the Tel
 4. **[How to make a Texture Mod (Part 3/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-put-your-new-textures-in-game)**
 
 ### Articles
-1. **[TTArch Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Telltale-Archive-Files**
+1. **[TTArch Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Telltale-Archive-Files)**
 2. **[Textures Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information)**
 3. **[Surface Format Lookup Table](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats)**
 
