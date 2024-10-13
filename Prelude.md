@@ -43,11 +43,11 @@ The tutorial will cover most of this. The idea is:
 `JSON` files will be generated when you convert the `D3DTX` file for the first time. They are **very** important, because they store additional useful data that is lost during the conversion. In any case, **DO NOT DELETE THEM!** 
 
 #### What software do I need to edit `D3DTX`?
-- For extracting use `[Telltale Explorer](https://quickandeasysoftware.net/software/telltale-explorer)`. It has a GUI with a built-in image viewer and filtering options. There is also `[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)`, but it is outdated.
+- For extracting use [`Telltale Explorer`](https://quickandeasysoftware.net/software/telltale-explorer). It has a GUI with a built-in image viewer and filtering options. There is also [`ttarchext`](http://aluigi.altervista.org/papers.htm#ttarchext)`, but it is outdated.
 - For converting use the `Telltale Texture Tool`.
-- For editing use `[Paint.NET](https://www.getpaint.net/)`, `[GIMP](https://www.gimp.org/downloads/)` or `Photoshop` with `[NVIDIA's Texture Tools Exporter](https://developer.nvidia.com/texture-tools-exporter)`. 
-- For advanced editing (super rare cases) use the `[NVIDIA Texture Tools Exporter](https://developer.nvidia.com/texture-tools-exporter)` or the legacy `[DirectX Texture Tool](https://www.microsoft.com/en-us/download/details.aspx?id=8109)`.
-- For debugging purposes use Lucas's `[Telltale Inspector](https://github.com/LucasSaragosa/TelltaleInspector)`.
+- For editing use [`Paint.NET`](https://www.getpaint.net/), [`GIMP`](https://www.gimp.org/downloads/) or `Photoshop` with [`NVIDIA's Texture Tools Exporter`](https://developer.nvidia.com/texture-tools-exporter). 
+- For advanced editing (super rare cases) use the [`NVIDIA Texture Tools Exporter`](https://developer.nvidia.com/texture-tools-exporter) or the legacy [`DirectX Texture Tool`](https://www.microsoft.com/en-us/download/details.aspx?id=8109).
+- For debugging purposes use Lucas's [`Telltale Inspector`](https://github.com/LucasSaragosa/TelltaleInspector).
 
 #### What is the difference between `Telltale Explorer` and `Telltale Texture Tool` regarding textures?
 `Telltale Explorer` can open `TTARCH` and can only export `DDS` or `PNG` images.
