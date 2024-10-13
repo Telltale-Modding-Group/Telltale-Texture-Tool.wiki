@@ -1,8 +1,9 @@
-## [Home](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/home.md)
+|[[Home]]|
+|---|
 
-## Reporting an Issue/Bug
+# Reporting an Issue/Bug
 
-Welcome to the Issue/Bug Reporting page for the Texture Mod Tool. This is meant to help guide you on how to report an issue to us. If you happen to come across a bug, or an issue with the Mod Launcher. **Please report the issue here.**
+Welcome to the Issue/Bug Reporting page for the Telltale Texture Tool. This is meant to help guide you on how to report an issue to us. If you happen to come across a bug, or an issue with the Mod Launcher. **Please report the issue here.**
 
 **Reporting issues allow you to help us improve the application through increased stability and/or more features.**
 ### What should I write when reporting an issue?
