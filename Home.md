@@ -10,7 +10,7 @@ This is the home page containing all sections with information regarding the Tel
 1. **[How to make a Texture Mod (Prelude)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Prelude)**
 2. **[How to make a Texture Mod (Part 1/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-find-and-extract-textures)**
 3. **[How to make a Texture Mod (Part 2/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-use-Telltale-Texture-Tool)**
-4. **[How to make a Texture Mod (Part 3/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-put-your-new-textures-in-game)**
+4. **[How to make a Texture Mod (Part 3/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-put-your-new-textures-in-the-game)**
 
 ### Articles
 1. **[TTArch Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Telltale-Archive-Files)**
