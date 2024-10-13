@@ -1,4 +1,5 @@
-## [Home](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/home.md)
+|[[Home]]|
+|---|
 
 This page contains information regarding Telltale textures only.
 
