@@ -1,13 +1,14 @@
-## [Home](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/home.md)
+|[[Home]]|
+|---|
 
 # How to edit using `Paint.NET` and convert back to `D3DTX`
 
 #### Welcome to the third and final part of the tutorial. In this section we focus on how to use `Paint.NET` and the `Telltale Texture Tool`! In this tutorial, we will try to mod Clementine's Season 2 hat in The Walking Dead: The Telltale Definitive Series.
 
 > [!IMPORTANT]
-> Make sure you have read the [application guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/application_guide.md)!
+> Make sure you have read the [application guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Application-Guide)!
 > 
-> Make sure you have read the [prelude](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/tutorial_prelude.md)!
+> Make sure you have read the [prelude](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Prelude)!
 > 
 > We use `Paint.NET` and `Telltale Texture Tool v2.5.0` for this part of the tutorial, so make sure you have them downloaded and installed.
 ---
@@ -44,7 +45,7 @@ Enable mip generation if the original texture had them.
 Save the file the same directory where you store the `JSON` files.
 
 > [!TIP]
-> This [article](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/surfaces.md) contains additional information regarding surface formats.
+> This [article](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats) contains additional information regarding surface formats.
 
 > [!NOTE]
 > Upscaling/downscaling textures **is possible**.
@@ -87,7 +88,7 @@ Copy the **modified D3DTX** file and put it inside the game's directory.
 > The game will prioritize loading the new files rather than the ones in the game archives. 
 
 > [!TIP] 
-> If you want to put the texture inside a TTARCH, check out this somewhat-outdated [wiki](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/embed_ttarch.md).
+> If you want to put the texture inside a TTARCH, check out this somewhat-outdated [wiki](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-create-a-TTARCH-file).
 
 Here's how mine looks:
 
@@ -95,11 +96,12 @@ Here's how mine looks:
 
 # Let's test it!
 
-[<img src="/wiki/tutorial_part3/ingame_sh1.png" width=800>](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/ingame_sh1.png) [<img src="/wiki/tutorial_part3/ingame_sh2.png" width=800>](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/ingame_sh2.png)
-[<img src="/wiki/tutorial_part3/ingame_sh3.png" width=800>](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/ingame_sh3.png)
+<img src="https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/ingame_sh1.png" width=800>
+<img src="https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/ingame_sh2.png" width=800>
+<img src="https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/ingame_sh3.png" width=800>
 
 It works! You may notice that the 'D' outline is still present on the hat. That is because there is another texture called **sk56_clementine200_hair_detail.d3dtx** containing that outline. If you want to get rid of the 'D', you have to edit that texture as well.
-> ##### Read [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/textures.md#navigation) about all texture types.
+> ##### Read [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information#navigation) about all texture types.
 
 ### That's it! If you encounter any issues either report them by or read this page about troubleshooting, which utilizes Telltale Inspector. 
 # Happy Modding!
@@ -112,4 +114,5 @@ It works! You may notice that the 'D' outline is still present on the hat. That 
 ![fr1](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/final_result1.png) | ![fr2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/final_result2.png)
 
 ### Final result:
-[<img src="https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/final_result3.png" width=800>](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/final_result3.png) [<img src="https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/final_result4.png" width=800>](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/final_result4.png)
+<img src="https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/final_result3.png" width=800> 
+<img src="https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/final_result4.png" width=800>
