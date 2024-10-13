@@ -1,10 +1,13 @@
+|[[Home]]|
+|---|
+
 # How to make a Texture Mod (Part 1)
 
 **Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** **Yes, a lot to read and seemingly a lot of steps but it's not hard, trust me. I just detailed each step as much as I could.**
 
 **This first part of the tutorial is for using the application and extracting/editing/converting the textures.**
 
-## [Make sure you read the tutorial prelude before beginning](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Prelude))
+## [Make sure you read the tutorial prelude before beginning](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Prelude))
 
 There is a lot of important information that we go over in the prelude, so be sure to give it a read and then come back here so we can then get started.
 
@@ -14,15 +17,15 @@ There is a lot of important information that we go over in the prelude, so be su
 
 Open the application, simple and straightforward.
 
-![tut1](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-part1/p1_1.png)
+![tut1](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut1_old.png)
 
 Go to the folder icon and click it to browse for your folder containing your **.d3dtx** textures.
 
-![tut2](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut2.png)
+![tut2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut2_old.png)
 
 It will open a folder browser, in here navigate and find the folder that contains your **.d3dtx** textures. Worth mentioning you can just have a single **.d3dtx** file in there or multiple. Once your folder is selected in the browser, just click **Select Folder**.
 
-![tut3](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut3.png)
+![tut3](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut3_old.png)
 
 ## Step 2/9 - Converting textures to .dds
 
@@ -30,7 +33,7 @@ Once you select your folder, the **Textures Directory section** will be populate
 
 It's worth mentioning that as of v1.0.0 the application will freeze for a few moments, but it will not crash. Just let it run and the conversion will be complete.
 
-![tut4](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut4.png)
+![tut4](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut4_old.png)
 
 ## Step 3/9 - Browsing through the .dds textures
 
@@ -38,11 +41,11 @@ Once the application finishes converting the **.d3dtx** textures, it will remove
 
 **With this process complete you can now browse through the textures and find which one you want to modify.**
 
-![tut5](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut5.png)
+![tut5](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut5_old.png)
 
 **Once you have picked your .dds file to edit**, be sure to select it in the application like so, and before we move forward the next step is to look in the **Image Properties** section to know what to keep in mind when saving the texture after modification.
 
-![tut6](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut6.png)
+![tut6](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut6_old.png)
 
 ## Step 4/9 - Noting the Image Properties (IMPORTANT)
 
@@ -50,13 +53,13 @@ Look under the **Image Properties** section of the selected image you want to mo
 
 If the texture has mipmap information. **Has Mip Maps** will be displaying True along with **Mip Map Count** which will display the number of mipmaps. Occasionally when saving a dds texture the mipmap count will change, **this is fine** and won't ruin the texture. We just want to make sure that when we modify and save the image, that our image editing software generates mipmaps and is also saving in the same compression type as the original.
 
-![tut7](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut7.png)
+![tut7](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut7_old.png)
 
 ## Step 5/9 - Opening the Image in your editing software
 
 Once we have the information noted. To get the texture you can **right-click** on the File Browser in the **Textures Directory** section and click **Open Folder** to open the folder in File Explorer.
 
-![tut8](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut8.png)
+![tut8](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut8_old.png)
 
 Once you have it open in file explorer you can right click and edit this image in the following programs. 
 
@@ -64,7 +67,7 @@ Once you have it open in file explorer you can right click and edit this image i
 
 In the case of this tutorial we are using **[Photoshop](https://www.adobe.com/products/photoshop.html)** with **[this DDS plugin](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html)** but the same steps will apply to **[Paint.NET](https://www.getpaint.net/)**. **[Photoshop](https://www.adobe.com/products/photoshop.html)** will ask for a prompt like this. It's self-explanatory but I'll describe it in a little more detail.
 
-![tut9](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut9.png)
+![tut9](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut9_old.png)
 
 Checking the field here will load the different mipmap levels into **separate layers** in the image editor. You can do this however you need to keep in mind that when you are making changes to one layer you will need to do the same to each different mipmap layer which can get tedious. **For convenience and ease, I recommend leaving this off as we can generate mipmaps from the single texture later when saving, which is the next step.**
 
@@ -82,36 +85,36 @@ Worth noting here that the modified image here is the same resolution as the ori
 
 Minor note: If your application is giving an error indicating that it can't save the file because it's being used by another process, it's because the Texture Mod Tool is using it so just be sure to close it and then try saving the file again.
 
-![tut10](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut10.png)
+![tut10](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut10_old.png)
 
 ## Step 7/9 - Opening the Texture Mod Tool application and viewing/verifying the texture
 
 Once we have our final modified texture, we will return to the application to view and verify the texture. We can see that the image dimensions are the same, the format is also the same and along with that the texture has mipmaps as well. The mipmap count did grow compared to the original however this is okay, the important thing here is that the image has mipmaps.
 
-![tut11](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut11.png)
+![tut11](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut11_old.png)
 
 ## Step 8/9 - Converting the textures back into a D3DTX format
 
 After we finished verifying our texture data and information we can now start the conversion process of putting these back into their native **.d3dtx** format. Simply click the **Convert To D3DTX** button in the **Textures Directory** section.
 
-![tut12](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut12.png)
+![tut12](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut12_old.png)
 
  **Once we click the Convert To D3DTX button in the Textures Directory section it will ask you what folder to save the modified textures into.** Simply select an empty folder and click **Select Folder**. Once again as of v1.0.0 the application will freeze for a moment as it begins to convert the textures into a **.d3dtx** format.
 
-![tut13](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut13.png)
+![tut13](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut13_old.png)
 
 ## Step 9/9 - Conversion Complete
 
 Once the conversion is complete, the application will automatically open file explorer to the folder in which your modified textures were saved to. In this case, we can see all of our converted textures and I have selected the main texture that I modified.
 
-![tut14](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut14.png)
+![tut14](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/tut14_old.png)
 
-# [Part 2](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2))
+# [Part 2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))
 
-**This next section is where we will sort of split off because how one would go about this can vary. You can still follow along just by clicking **[Part 2](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2))**, but there are two ways we can now integrate this modified texture back into the game.**
+**This next section is where we will sort of split off because how one would go about this can vary. You can still follow along just by clicking **[Part 2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))**, but there are two ways we can now integrate this modified texture back into the game.**
 
 Main Route 1
-- **[Part 2](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2))** describes how to do it where we use **[Telltale Script Editor](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor)** to build the textures into a custom .ttarch2 archive, and this can either added in manually or can be added in using the **[Telltale Mod Launcher](https://github.com/Telltale-Modding-Group/TelltaleModLauncher)**. **We recommend it this way** as it's non-destructive to the game files, and distribution of this mod is made much easier as the **[Telltale Script Editor](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor)** builds the final mod into a .zip file that is compatible with the **[Telltale Mod Launcher](https://github.com/Telltale-Modding-Group/TelltaleModLauncher)**.
+- **[Part 2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))** describes how to do it where we use **[Telltale Script Editor](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor)** to build the textures into a custom .ttarch2 archive, and this can either added in manually or can be added in using the **[Telltale Mod Launcher](https://github.com/Telltale-Modding-Group/TelltaleModLauncher)**. **We recommend it this way** as it's non-destructive to the game files, and distribution of this mod is made much easier as the **[Telltale Script Editor](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor)** builds the final mod into a .zip file that is compatible with the **[Telltale Mod Launcher](https://github.com/Telltale-Modding-Group/TelltaleModLauncher)**.
 
 Alternative Route 1
 - With the D3DTX files you can actually drop them in the Game Directory Archives/Packs folder that contain the .ttarch2 archives and the game will actually see it and load it up.
@@ -119,8 +122,8 @@ Alternative Route 1
 Alternative Route 2
 - This is the old way of doing it, it's more complicated and destructive but it's another way of doing it, it involves using **[ttarchext](http://aluigi.altervista.org/papers.htm#ttarchext)** which is a console application and will require you to manually extract the archive, replace the texture file, repack the archive, and replace the original archive with the modified one. This is an acceptable option, However, as stated, it is destructive to the game files and distribution would require you to send the whole archive which can get difficult fast as txmesh archives happen to be the biggest ones in size in the game files.
 
-**So on to **[Part 2](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2))** where we build this texture into a mod ready file!**
+**So on to **[Part 2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))** where we build this texture into a mod ready file!**
 
-For the record, the final result after integrating it into The Walking Dead Definitive Edition (and **[Part 2](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2))** will describe how to get the mod built/tested/ready).
+For the record, the final result after integrating it into The Walking Dead Definitive Edition (and **[Part 2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))** will describe how to get the mod built/tested/ready).
 
-![result](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/result.png)
+![result](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/result_old.png)
