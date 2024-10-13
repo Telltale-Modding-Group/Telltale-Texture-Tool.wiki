@@ -1,4 +1,5 @@
-## [Home](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/home.md)
+|[[Home]]|
+|---|
 
 # How to make a Texture Mod (Prelude)
 
@@ -9,9 +10,9 @@
 ### PLEASE READ THE Q/A FULLY BEFORE YOU BEGIN
 
 #### Tutorial contents:
-1. **[The first part](/Docs/tutorial_part1/tutorial_part_1.md)**  is about locating and extracting the textures using Telltale Explorer. 
-2. **[The second part](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part2/tutorial_part_2.md)** is about using the Telltale Texture Tool. 
-3. **[The third part](/Docs/tutorial_part3/tutorial_part_3.md)** is about editing these textures and putting them in-game.
+1. **[The first part](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-find-and-extract-textures)** is about locating and extracting the textures using Telltale Explorer. 
+2. **[The second part](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-use-Telltale-Texture-Tool)** is about using the Telltale Texture Tool. 
+3. **[The third part](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-put-your-new-textures-in-the-game)** is about editing these textures and putting them in-game.
 
 ---
 
@@ -21,7 +22,7 @@
 Textures are images which are applied to models. These models include, but are not limited to characters, objects, maps, items, menus, etc.
 
 #### What are `D3DTX` files?
-These are the textures files for the Telltale Tool Engine. More details can be found [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/d3dtx.md)
+These are the textures files for the Telltale Tool Engine. More details can be found [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/D3DTX-File-Information).
 I will often refer to them as either "Telltale textures" or "`D3DTX` files/textures".
 
 #### Where are the Telltale textures files? I only find `TTARCH` files or `LENC` files in the game's directory.
@@ -71,7 +72,7 @@ Usually the answer to that question is - the one you are most comfortable with. 
 - `Telltale Inspector` for debugging.
 
 #### Which textures do I need to edit? Where do I find them?
-[This page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/textures.md) should answer anything regarding the textures themselves.
+[This page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information) should answer anything regarding the textures themselves.
 
 ---
-# [Click here to begin the tutorial!](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part1/tutorial_part_1.md)
+# [Click here to begin the tutorial!](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-find-and-extract-textures)
