@@ -1,18 +1,19 @@
-## [Home](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/home.md)
+|[[Home]]|
+|---|
 
 # How to find and extract textures 
 
 #### Welcome to the first part of the tutorial on how to make a texture mod for Telltale's games. In this section we focus on how to find and extract the textures needed for your mods! In this tutorial, we will try to mod Clementine's Season 2 hat in The Walking Dead: The Telltale Definitive Series. The same principles apply to ALL GAMES!
 
 > [!IMPORTANT]
-> Make sure you read the [prelude](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/tutorial_prelude.md)!
+> Make sure you read the [prelude](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Prelude)!
 
 #### We use `Telltale Explorer` for this part of the tutorial, so make sure to download it.
 ---
 
 ### Step 1/4 - Locating the textures
 Telltale store their files in `TTARCH/TTARCH2` files also know as **Telltale archives**, which we can open with Telltale Explorer. Now the question remains - which? Luckily, Telltale has good naming conventions. 
-Check [this](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/textures.md#where-are-the-textures-stored) article to get to know what each archive contains. For now, let's focus on those which finish with `txmesh`.
+Check [this](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information#where-are-the-textures-stored) article to get to know what each archive contains. For now, let's focus on those which finish with `txmesh`.
 
 Here is an example of how TWD:TTDS directory looks like. 
 ![p1_1](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part1/p1_1.png)
@@ -34,7 +35,7 @@ Click on `Open` or **double click**.
 ---
 ## Step 3/4 - Finding the right textures
 After you opened the archive, it should look like this. 
-> Check [this](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/textures.md#how-to-recognize-the-type-of-the-texture-and-where-its-used) section to know how to recognize the files. 
+> Check [this](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information#how-to-recognize-the-type-of-the-texture-and-where-its-used) section to know how to recognize the files. 
 
 ![p1_4](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part1/p1_4.png)
 
@@ -65,4 +66,4 @@ Click `View` and choose `.d3dtx`.
 
 ![p1_6](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part1/p1_6.png)
 
-# Congratulations, you can now locate and extract the right textures! [You can now go to Part 2!](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part2/tutorial_part_2.md)
+# Congratulations, you can now locate and extract the right textures! [You can now go to Part 2!](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-use-Telltale-Texture-Tool)
