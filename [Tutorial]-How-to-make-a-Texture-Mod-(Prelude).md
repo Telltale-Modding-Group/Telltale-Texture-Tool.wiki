@@ -1,3 +1,6 @@
+|[[Home]]|
+|---|
+
 # How to make a Texture Mod (Prelude)
 
 **Welcome to the tutorial on how to make a texture mod for** ***The Walking Dead Definitive Edition!*** 
