@@ -1,9 +1,10 @@
-## [Home](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/home.md)
+|[[Home]]|
+|---|
 
 This page contains information regarding textures.
 
 ### How do I find the textures?
-Use Telltale Explorer. [This part of the tutorial explains how to use it.](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part1/tutorial_part_1.md)
+Use Telltale Explorer. [This part of the tutorial explains how to use it.](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-find-and-extract-textures)
 
 ### Where are the textures stored?
 I mentioned that they are stored in **TTARCH files**, but you may have seen there are *a lot*. Let's see how to recognize what a particular archive stores.
@@ -28,7 +29,7 @@ The last word describes what files are stored there. The texture related ones ar
 | **all** |<ul><li>Small amount of textures are stored there.</li><li>Contains a lot of varying file types.</li></ul>
 > Example: Most of the common textures for TWDS1 in TWD:DE are stored in ProjectSeason1_txmesh.ttarch2 archive.
 
-There are other types or archives and Telltale types. Check out [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/ttarch.md)
+There are other types or archives and Telltale types. Check out [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Telltale-Archive-Files)
 
 ### Which textures do I need to edit?
 This question is a complicated one and it depends on what the user wants. Let's answer some additional questions first.
@@ -37,7 +38,7 @@ This question is a complicated one and it depends on what the user wants. Let's 
 There are a lot of types of textures. [This article](https://www.reallusion.com/iclone/help/iclone3/15_multiple_channel_texture_mapping/types_of_maps.htm) explains the main ones. Typically *(unless you are an experienced texture artist)* you would only really need to be modifying the diffuse textures. 
 
 ##### What are diffuse textures?
-**[Diffuse textures](https://www.reallusion.com/iclone/help/iclone3/15_multiple_channel_texture_mapping/types_of_maps.htm)** are just the raw material/model colors and these textures typically have no suffix after them in their file names like [_spec, _ink, _detail, etc.](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/textures.md#navigation) 
+**[Diffuse textures](https://www.reallusion.com/iclone/help/iclone3/15_multiple_channel_texture_mapping/types_of_maps.htm)** are just the raw material/model colors and these textures typically have no suffix after them in their file names like [_spec, _ink, _detail, etc.](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information#navigation) 
 > Sometimes you may not find the texture you are looking for. It may be stored in a different archive.
 
 ### How to recognize the type of the texture and where it is used? 
@@ -79,10 +80,9 @@ A lot of textures have mips. They are basically lower resolution textures that a
 #### What is a surface format/compression type?
 Pixel data is **not** always stored in `RGB` or `RGBA` format as one would presume. There can be many different ways of storage for optimization purposes in order to save space. There are compressed and uncompressed formats, stored in different data types with different amount of channels.
 > [This page](https://www.khronos.org/opengl/wiki/Image_Format) has somewhat compact information if you are more interested. 
-> Check out [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/surfaces.md) for all available surface formats.
-> Check out [this file](/DDS_D3DTX_Converter_GUI/DDS_D3DTX_Converter/Telltale/TelltaleEnums/T3SurfaceFormat.cs) for more technical information of all available Telltale surface formats.
+> Check out [this page](a) for all available surface formats.
  
- #### What is a texture layout?
+#### What is a texture layout?
 Textures can be `2D`, `Volumemaps (3D)` `Cubemaps`, `2D Array` or `Cubemap array`.
 Telltale commonly use `2D`. In rare cases - `2D Array` or `Cubemaps`. Skunkcape have used volumemaps for lookups.
 Here are some examples on how they should look like.
@@ -92,21 +92,20 @@ Here are some examples on how they should look like.
 
  > [This page](https://www.khronos.org/opengl/wiki/Texture#Theory) has somewhat compact information if you are more interested. 
 
-
 ### This information is overwhelming!
 Take a small break. I suggest looking through it briefly.
 In any case, Telltale mostly uses `BC1`, `BC2`, `BC3`, `BC4` and `BC5` compressed formats, and `RGBA8`, `BGRA8` and `A8` uncompressed formats.
 As for texture layouts - 99.9% are 2D textures.
-> Check out [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/surfaces.md) for all available surface formats.
+> Check out [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats) for all available surface formats.
 
 ### This information is still overwhelming!
 The `Telltale Texture Tool` provides `Image Properties` section, which reveals the most important information. Generally, try aiming for the same properties. Sometimes you can even change the surface format.
-> Check out [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/surfaces.md) to know in which format to save.
+> Check out [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats) to know in which format to save.
 
 ### What changes can we make to textures?
 You can change the width, height, surface format and the mip count.
 We can technically make new textures with different layouts.
-> See [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/surfaces.md) to know which format to use depending on the texture type.
+> See [this page](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats) to know which format to use depending on the texture type.
 
 > [!CAUTION]  
 > If the game crashes, that means the format is not supported for the game. An example being BC6H, which is not supported on older Telltale titles. Try different ones! The only one that works on all games is ARGB8 (or RGBA8).
