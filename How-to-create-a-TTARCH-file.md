@@ -1,9 +1,11 @@
-
-## [Home](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/home.md)
+|[[Home]]|
+|---|
 
 # How to make a put a D3DTX inside a TTARCH
 
-> Warning: This guide is outdated as of 2024. Telltale Script Editor has received support for newer titles. Additionally this guide uses the original wiki for example.
+> [!WARNING]
+> This guide is very outdated as of 2024. Additionally, Telltale Script Editor has received support for more titles. 
+
 #### Welcome to the alternative guide on how to put your new textures inside the archives. **Yes, a lot to read and seemingly a lot of steps but it's not hard, trust me. I just detailed each step as much as I could.**
 
 #### Before we begin, you need to make sure you install **[Telltale Script Editor](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor)** as we will use this to build our mod file. As a plus you can also keep adding to this mod file we create if you want to modify more textures.
