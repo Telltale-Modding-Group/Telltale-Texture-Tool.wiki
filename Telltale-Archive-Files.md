@@ -1,4 +1,5 @@
-## [Home](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/home.md)
+|[[Home]]|
+|---|
 
 This page has information regarding **Telltale Archives (TTARCH/TTARCH2)**.
 ## [WIP]
@@ -46,7 +47,7 @@ Telltale has many different files.
 | **skl** |  Contains skeletal structure for meshes.
 | **d3dtx** | <ul><li>Texture files.</li> <li> Used on d3dmesh.</li></ul>
 | **prop** | <ul><li>Contains references and other information used internally by Telltale's engine to create objects.</li> <li>May contain all sorts of different objects, ranging from characters and weapons to UI elements to lighting.</li></ul>
-| **scene** | <ul><li>A special type of **prop** file. .</li> <li>Contains all objects in a given scene..</li></ul>
+| **scene** | <ul><li>A special type of **prop** file.</li> <li>Contains all objects in a given scene.</li></ul>
 | **chore** | Action sequences used in cutscenes. 
 | **dlg** | [WIP]
 | **landb** | Dialog/speech information.
@@ -63,3 +64,4 @@ Telltale has many different files.
 #### If you want to edit or use these files in-game, check out [Mawrak's Telltale Custscene Editor](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor-Tweaks) and its wiki.
 
 #### Common question: Can I use files from other games?
+Usually - no, but sometimes you can. Generally, it requires editing `PROP` files to make them work.
