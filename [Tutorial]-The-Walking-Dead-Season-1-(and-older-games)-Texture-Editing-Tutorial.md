@@ -1,3 +1,6 @@
+|[[Home]]|
+|---|
+
 **The Walking Dead Season 1 (+older Telltale games) Texture Editing Tutorial**
 
 _Same tutorial in Google Docs form: https://docs.google.com/document/d/1QmCCRsDoHevPdqYq9J_uhm-VLfzhierTen44tnOacbk/_
