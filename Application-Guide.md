@@ -74,7 +74,7 @@ This section displays the properties of the currently selected texture.
 - `Alpha Mode` - Indicates the alpha mode of the texture.
 - `Texture Layout` - Displays the layout of the texture.
 
-More information can be found [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/textures.md) and [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/surfaces.md).
+More information can be found [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information) and [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats).
 
 #### Advanced Options
 ![ui-guide7](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/application_guide/advanced_options.png)
@@ -104,7 +104,9 @@ When you click on `Debug Information`, you will see additional information about
 Examples:
 
 The D3DTX variant of the texture:
+
 ![ui-guide8](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/application_guide/debug_information_d3dtx.png)
 
-Example: The DDS variant of the texture:
+The DDS variant of the texture:
+
 ![ui-guide9](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/application_guide/debug_information_dds.png)
