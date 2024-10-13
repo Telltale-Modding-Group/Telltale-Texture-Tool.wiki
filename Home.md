@@ -3,26 +3,26 @@
 This is the home page containing all sections with information regarding the Telltale Texture Tool. If you have trouble understanding in English, you can translate the page with your in-built browser translator.
 
 ### Table of Contents
-1. **[Application Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/application_guide/application_guide.md)**
-2. **[Reporting issues/bugs](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/issue.md)**
+1. **[Application Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Application-Guide)**
+2. **[Reporting issues/bugs](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-report-an-issue)**
 
 ### Tutorials
-1. **[How to make a Texture Mod (Prelude)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/tutorial_prelude.md)**
-2. **[How to make a Texture Mod (Part 1/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part1/tutorial_part_1.md)**
-3. **[How to make a Texture Mod (Part 2/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part2/tutorial_part_2.md)**
-4. **[How to make a Texture Mod (Part 3/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial_part3/tutorial_part_3.md)**
+1. **[How to make a Texture Mod (Prelude)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Prelude)**
+2. **[How to make a Texture Mod (Part 1/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-find-and-extract-textures)**
+3. **[How to make a Texture Mod (Part 2/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-use-Telltale-Texture-Tool)**
+4. **[How to make a Texture Mod (Part 3/3)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/How-to-put-your-new-textures-in-game)**
 
 ### Articles
-1. **[TTArch Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/ttarch.md)**
-2. **[Textures Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/textures.md)**
-3. **[Surface Format Lookup Table](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/articles/surfaces.md)**
+1. **[TTArch Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Telltale-Archive-Files**
+2. **[Textures Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information)**
+3. **[Surface Format Lookup Table](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats)**
 
 ### Older Articles and Tutorials
-1. **[Application Guide](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BHelp%5D-Application-Guide)**
-2. **[Reporting issues/bugs](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug)**
+1. **[Application Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Application-Guide)**
+2. **[Reporting issues/bugs](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Reporting-an-Issue-or-Bug)**
 ---
-1. **[How to make a Texture Mod (Prelude)](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Prelude))**
-2. **[How to make a Texture Mod (Part 1)](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-1))**
-3. **[How to make a Texture Mod (Part 2)](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D--How-to-make-a-Texture-Mod-(Part-2))**
+1. **[How to make a Texture Mod (Prelude)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Prelude))**
+2. **[How to make a Texture Mod (Part 1)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-1))**
+3. **[How to make a Texture Mod (Part 2)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))**
 
-For The Walking Dead Season 1 (2012) and older games texture editing check out [this tutorial.](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/wiki/%5BTutorial%5D-The-Walking-Dead-Season-1-(and-older-games)-Texture-Editing-Tutorial)
+For The Walking Dead Season 1 (2012) and older games texture editing check out [this tutorial.](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-The-Walking-Dead-Season-1-(and-older-games)-Texture-Editing-Tutorial)
