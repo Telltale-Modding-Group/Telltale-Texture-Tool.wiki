@@ -15,12 +15,15 @@ This is the home page containing all sections with information regarding the Tel
 ### Articles
 1. **[TTArch Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Telltale-Archive-Files)**
 2. **[Textures Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information)**
-3. **[Surface Format Lookup Table](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats)**
+3. **[Surface Formats](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Surface-Formats)**
+4. **[D3DTX File Information](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/D3DTX-File-Information)**
 
-### Older Articles and Tutorials
-1. **[Application Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Application-Guide)**
-2. **[Reporting issues/bugs](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Reporting-an-Issue-or-Bug)**
 ---
+
+### Outdated Articles and Tutorials
+**[Application Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Application-Guide)**
+**[Reporting issues/bugs](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Reporting-an-Issue-or-Bug)**
+
 1. **[How to make a Texture Mod (Prelude)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Prelude))**
 2. **[How to make a Texture Mod (Part 1)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-1))**
 3. **[How to make a Texture Mod (Part 2)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))**
