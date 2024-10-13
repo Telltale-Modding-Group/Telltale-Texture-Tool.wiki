@@ -1,3 +1,6 @@
+|[[Home]]|
+|---|
+
 # Application Guide
 
 This page is meant to introduce users to the software's UI. The application window is resizable, and each column section can be scaled as well to suit your viewing needs.
