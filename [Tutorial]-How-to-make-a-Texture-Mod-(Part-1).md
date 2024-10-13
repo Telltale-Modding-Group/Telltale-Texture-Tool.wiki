@@ -14,7 +14,7 @@ There is a lot of important information that we go over in the prelude, so be su
 
 Open the application, simple and straightforward.
 
-![tut1](https://github.com/Telltale-Modding-Group/DDS-D3DTX-Converter/blob/main/tutorial-screenshots/tut1.png)
+![tut1](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-part1/p1_1.png)
 
 Go to the folder icon and click it to browse for your folder containing your **.d3dtx** textures.
 
