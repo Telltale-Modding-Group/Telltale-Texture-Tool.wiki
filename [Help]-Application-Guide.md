@@ -1,12 +1,15 @@
+|[[Home]]|
+|---|
+
 # Application Guide
 
 This page is meant to help inform and guide users as to how this application works and what are the different UI elements to it. The application window is also resizable, and each section can be scaled as well to suit your viewing needs.
 
-![Main Thumb](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/tutorial-screenshots/mainThumb.png)
+![Main Thumb](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/MainThumb_old.png)
 
 ## Top Menu Bar
 
-![ui-guide0](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/tutorial-screenshots/ui-guide0.png)
+![ui-guide0](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/ui-guide0_old.png)
 
 Not much to see in the top bar of the application. 
 
@@ -32,7 +35,7 @@ This section contains a simple file browser for selecting and viewing all of you
 **In the middle of this section**
 - **File Browser** - a listview of the .dds, .header, .d3dtx files that are in your directory
 
-![ui-guide5](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/tutorial-screenshots/ui-guide5.png)
+![ui-guide5](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/ui-guide5_old.png)
 
 **There is also a context menu for the middle section** (Right-click on this section in the application)
 - **Refresh** - simply refreshes the Listview in case there are any changes and the application doesn't update the interface.
@@ -45,13 +48,13 @@ This section contains a simple file browser for selecting and viewing all of you
 
 ## Output Section
 
-![ui-guide2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/tutorial-screenshots/ui-guide2.png)
+![ui-guide2](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/ui-guide2_old.png)
 
 This section contains an Output in which information is written during the conversion process.
 
 ## DDS Image Preview
 
-![ui-guide3](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/tutorial-screenshots/ui-guide3.png)
+![ui-guide3](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/ui-guide3_old.png)
 
 This section contains an image viewer for viewing DDS textures. It's worth noting that this only displays .DDS images, not D3DTX images (hence the name DDS Image Preview).
 
@@ -64,7 +67,7 @@ This section contains an image viewer for viewing DDS textures. It's worth notin
 
 ## Image Properties
 
-![ui-guide4](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/tutorial-screenshots/ui-guide4.png)
+![ui-guide4](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/blob/main/Docs/tutorial-screenshots/ui-guide4_old.png)
 
 This section contains and shows the properties of an image when it's selected from the Listview in the Textures Directory section
 
