@@ -12,14 +12,13 @@ Since `D3DTX` can have texture data from multiple file formats, this technically
 Binary representation (in order of the fields):
 
 After `Poker Night 2` D3DTX 
-- Usually MSV5 or MSV6  metaheaders (with the exception of Poker Night 2 being MTRE).
+- Usually MSV5 or MSV6 metaheaders (with the exception of Poker Night 2 being MTRE).
 - Stores some filtering options used by meshes.
 - Stores the platform which is made for (unreliable field, does not affect the texture in-game).
 - Stores the name of the file, which is referenced through Lua.
 - Can store the original file name which was used for importing.
-- Stores width, height, depth and array size.
-- Stores the mip count.
-- Stores the image format.
+- Stores width, height, mip count and surface format.
+- Stores depth and array size when the engine upgraded to DirectX11.
 - Stores the texture layout.
 - Stores some color swizzling data (does not affect the texture in-game, only when it was being imported).
 - Can disable some mips. (Lazy hack used in console editions.)
@@ -31,9 +30,8 @@ Pre-Poker Night 2 D3DTX
 - Stores some filtering options used by meshes.
 - Stores the name of the file, which is referenced through Lua.
 - Can store the original file name which was used for importing.
-- Stores width, height.
-- Stores the mip count.
-- Stores the ORIGINAL image format value. (For example, `DXT1` is shown as `DXT1` instead of a number.)
+- Stores width, height and mip count.
+- Stores the ORIGINAL image format value. (For e.g. they use the [Direct3D9 format enums](https://learn.microsoft.com/en-us/windows/win32/direct3d9/d3dformat) for PC, and [XENOS](https://github.com/Skate-Modding-Team/Skate-File-Format-Documentation/blob/28d7bea995ef5a8b8855b2de0ce8f57ad6ae2cb8/Skate%20File%20Format%20Documentation/RenderWare/Render/Quick%20and%20Dirty%20IDA%20Export.h) for Xbox 360).
 - Can store multiple texture types.
 - Stores some Engine related data.
 - Stores whole containers inside the D3DTX.
