@@ -31,6 +31,9 @@ This section contains a simple file browser for selecting and viewing all of you
 - `Refresh Directory Button` - Refreshes the `file browser`.
 - `File Browser`  - A file explorer which displays `D3DTX`, `DDS`, `TGA`, `PNG`, `JPEG`, `BMP`, `TIFF`, and `JSON` files, as well folders (they do not have a file type). 
 
+> [!WARNING]
+> Despite the app allowing you to select multiple files, only the selected/highlighted file will be converted. To convert multiple files at once, please go to [this section](#Conversion-section).
+
 Inside the `File Browser`:
 - `Double clicking on a folder` - Opens the folder in Telltale Texture Tool.
 - `Double clicking on a file` - Opens the file with its preferred software.
