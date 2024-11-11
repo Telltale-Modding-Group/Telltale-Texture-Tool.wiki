@@ -75,6 +75,7 @@ These suffixes indicate and deal with other material properties.
 
 #### What are mips (mipmaps)?
 A lot of textures have mips. They are basically lower resolution textures that are embedded in the file and are used at a distance in the game engine to prevent **[aliasing and artifacts](https://gdbooks.gitbooks.io/legacyopengl/content/Chapter7/mip1.png)**. 
+
 ![mipmaps](http://archive.gamedev.net/archive/reference/programming/features/dxmipmap/mipmaps.gif)
 
 #### What is a surface format/compression type?
