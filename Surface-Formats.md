@@ -12,68 +12,68 @@ More information about different types of textures can be found [here](https://g
 
 | Telltale Surface Format | Equivalent Format | Notes 
 | ----------------------- | ----------- | -----------  
-| RGBA8 | R8G8B8A8_UNORM or R8G8B8A8_UNORM_SRGB<sup>[1](#myfootnote1)</sup> | <ul><li>Used for **diffuse** textures.</li><li>Use this save option if you do not want to lose quality.</li></ul> | 
-| ARGB8 | R8G8B8A8_UNORM or R8G8B8A8_UNORM_SRGB<sup>[1](#myfootnote1)</sup> | BC7_UNORM or BC7_UNORM_SRGB[^2] | <ul><li>Used for **diffuse** textures.</li></li><li>Use this save option if you do not want to lose quality.</li></ul> |
-| BC1<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote2)</sup> | BC1_UNORM or BC1_UNORM_SRGB[^1] |<ul><li>Used for **diffuse** textures **without alpha/transparency**.</li><li>Use this save option if you want your texture compressed.</li><li>Also known as **DXT1**.</li></ul>
-| BC2<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote2)</sup> | BC2_UNORM or BC2_UNORM_SRGB[^1] |<ul><li>Used for textures **with alpha/transparency**.</li><li>Use this save option if you want your texture **compressed**.</li><li>Also known as **DXT2** (pre-multiplied alpha) or **DXT3**.</li></ul>
-| BC3<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote2)</sup> | BC3_UNORM or BC3_UNORM_SRGB[^1] |<ul><li>Used for various textures **with alpha/transparency**.</li><li>Use this save option if you want your texture **compressed**.</li><li>Also known as **DXT4** (pre-multiplied alpha) or **DXT5**.</li></ul>
-| BC4<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote2)</sup> | BC4_UNORM | <ul><li>Used for ???</li><li>Also known as **ATI1**.</li><li>Use this save option if you want your texture **compressed**.</li></ul>
-| BC5<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote2)</sup> | BC5_UNORM |<ul><li>Used for **normal maps**.</li><li>Also known as **ATI2**.<li>Use this save option if you want your texture **compressed**.</li></ul>
-| BC6<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote2)</sup> | BC6H_UF16 | <ul><li>Use this save option if you want your texture **compressed**.</li></ul>
-| BC7<sup>[2](#myfootnote3)</sup> | BC7_UNORM or BC7_UNORM_SRGB<sup>[2](#myfootnote2)</sup> | <ul><li>Use this save option if you want your texture **compressed**.</li></ul>
-| ARGB16 | R16B16G16A16_UNORM |  <ul><li>Used for big detailed textures.</li><li> Only 1 such texture has been found. **(Poker Night 2 - ui_endofdemo_items.d3dtx)**</li></ul>
-| RGB565 | R5G6B5_UNORM | <ul><li>Used for **diffuse** textures.</li></ul>
-| ARGB1555 | B5G5R5A1_UNORM | 
-| ARGB4 | R4G4B4A4_UNORM | <ul><li>Used for **diffuse** textures.</li></ul>
-| ARGB2101010 | R10G10B10A2_UNORM | Requires swizzling the red and blue channels.
-| R16 | R16_UNORM | 
-| RG16 | R16G16_UNORM |
-| RGBA16 | R16G16B16A16_UNORM | 
-| RG8 | R8G8_UNORM |  
-| R32 | R32_FLOAT | 
-| RG32 | R32G32_FLOAT |
-| RGBA32 | R32G32B32A32_FLOAT |
-| R8 | R8_UNORM |  <ul><li>Equivalent to L8.</li></ul>
-| RGBA8S | R8G8B8A8_SNORM |
-| A8 | A8_UNORM |<ul><li>Used for detail or 1 color textures.</li></ul>
-| L8 | R8_UNORM | <ul><li>Equivalent to R8.</li><li>Used for old lookup textures.</li></ul>
-| AL8 | R8G8_UNORM | Used for look ups.
-| L16 | R16_UNORM | Use DirectX SDK (2010 version).
-| RG16S | R16G16_SNORM | 
-| RGBA16S | R16G16B16A16_SNORM | 
-| R16UI | R16_UINT|
-| RG16UI | R16G16 _UINT |
-| R16F | R16_FLOAT |
-| RG16F | R16G16_FLOAT | 
-| RGBA16F | R16G16B16A16_FLOAT | 
-| R32F | R32_FLOAT | 
-| RG32F | R32G32_FLOAT |  |
-| RGBA32F | R32G32B32A32_FLOAT | <ul><li>Used for light maps.</li><li>Use NVIDIA Texture Tool or DirectX SDK.</li></ul>
-| CTX1<sup>[5](#myfootnote5)</sup>  |
-| RGBA1010102F 
-| RGB111110F 
-| RGB9E5F | R9G9B9E5_SHAREDEXP
-| PVRTC2<sup>[3](#myfootnote3)</sup> | PVRTC 1 4bpp RGB
-| PVRTC4<sup>[3](#myfootnote3)</sup> | PVRTC 1 2bpp RGBA
-| PVRTC2a<sup>[3](#myfootnote3)</sup> | PVRTC 1 2bpp RGBA
-| PVRTC4a<sup>[3](#myfootnote3)</sup> | PVRTC 1 4bpp RGBA       
-| ATC_RGB<sup>[4](#myfootnote4)</sup> | ATC RGB
-| ATC_RGB1A<sup>[4](#myfootnote4)</sup> | ATC Explicit Alpha
-| ATC_RGBA<sup>[4](#myfootnote4)</sup> | ATC Interpolated Alpha
-| ETC1_RGB<sup>[4](#myfootnote4)</sup> | ETC1 RGB
-| ETC2_RGB<sup>[4](#myfootnote4)</sup> | ETC2_RGB
-| ETC2_RGB1A<sup>[4](#myfootnote4)</sup> | ETC2 R8G8B8A1
-| ETC2_RGBA<sup>[4](#myfootnote4)</sup> | ETC2 EAC RGBA
-| ETC2_R<sup>[4](#myfootnote4)</sup> | ETC2 EAC R11
-| ETC2_RG<sup>[4](#myfootnote4)</sup> | ETC2 EAC RG11
-| ASTC_RGBA_4x4<sup>[3](#myfootnote3)</sup> | ASTC 4x4
-| FrontBuffer | X8R8G8B8
+| RGBA8 | R8G8B8A8, Unorm[^1]| <ul><li>Used for **diffuse** textures.</li><li>Use this save option if you do not want to lose quality.</li></ul> | 
+| ARGB8 | R8G8B8A8, Unorm[^1] | <ul><li>Used for **diffuse** textures.</li></li><li>Use this save option if you do not want to lose quality.</li></ul> |
+| BC1[^2] | BC1, Unorm[^1] |<ul><li>Used for **diffuse** textures **without alpha/transparency**.</li><li>Use this save option if you want your texture compressed.</li><li>Also known as **DXT1**.</li></ul>
+| BC2[^2] | BC2, Unorm[^1] |<ul><li>Used for textures **with alpha/transparency**.</li><li>Use this save option if you want your texture **compressed**.</li><li>Also known as **DXT2** (pre-multiplied alpha) or **DXT3**.</li></ul>
+| BC3[^2] | BC3, Unorm[^1] |<ul><li>Used for various textures **with alpha/transparency**.</li><li>Use this save option if you want your texture **compressed**.</li><li>Also known as **DXT4** (pre-multiplied alpha) or **DXT5**.</li></ul>
+| BC4[^2] | BC4, Unorm | <ul><li>Used for ???</li><li>Also known as **ATI1**.</li><li>Use this save option if you want your texture **compressed**.</li></ul>
+| BC5[^2] | BC5, Unorm |<ul><li>Used for **normal maps**.</li><li>Also known as **ATI2**.<li>Use this save option if you want your texture **compressed**.</li></ul>
+| BC6[^2] | BC6H, UF16 | <ul><li>Use this save option if you want your texture **compressed**.</li></ul>
+| BC7[^2] | BC7, Unorm[^1] | <ul><li>Use this save option if you want your texture **compressed**.</li></ul>
+| ARGB16 | R16B16G16A16, Unorm |  <ul><li>Used for big detailed textures.</li><li> Only 1 such texture has been found. **(Poker Night 2 - ui_endofdemo_items.d3dtx)**</li></ul>
+| RGB565 | R5G6B5, Unorm | <ul><li>Used for **diffuse** textures.</li></ul>
+| ARGB1555 | B5G5R5A1, Unorm | <ul><li>Used for **diffuse** textures.</li></ul>
+| ARGB4 | R4G4B4A4, Unorm | <ul><li>Used for **diffuse** textures.</li></ul>
+| ARGB2101010 | B10G10R10A2, Unorm | Blue and red channels needs to be swapped to get to the DXGI format.
+| R16 | R16, Unorm |  <ul><li>Equivalent to L16.</li></ul>
+| RG16 | R16G16, Unorm |
+| RGBA16 | R16G16B16A16, Unorm | 
+| RG8 | R8G8, Unorm |   <ul><li>Equivalent to L8A8.</li></ul>
+| R32 | R32, Uint | 
+| RG32 | R32G32, Uint |
+| RGBA32 | R32G32B32A32, Uint |
+| R8 | R8, Unorm |  <ul><li>Equivalent to L8.</li></ul>
+| RGBA8S | R8G8B8A8, Snorm |
+| A8 | A8, Unorm |<ul><li>Used for detail or 1 color textures.</li></ul>
+| L8 | R8, Unorm | <ul><li>Equivalent to R8.</li><li>Used for old lookup textures.</li></ul>
+| AL8 | R8G8, Unorm | Used for look ups.
+| L16 | R16, Unorm | Use DirectX SDK (2010 version).
+| RG16S | R16G16, Snorm | 
+| RGBA16S | R16G16B16A16, Snorm | 
+| R16UI | R16, Uint |
+| RG16UI | R16G16, Uint |
+| R16F | R16, Float |
+| RG16F | R16G16, Float | 
+| RGBA16F | R16G16B16A16, Float | 
+| R32F | R32, Float | 
+| RG32F | R32G32, Float |  |
+| RGBA32F | R32G32B32A32, Float | <ul><li>Used for light maps.</li><li>Use NVIDIA Texture Tool or DirectX SDK.</li></ul>
+| CTX1[^5]  | CTX1, Unorm| Xbox 360 only compression.
+| RGBA1010102F | R10G10B10A2, Float
+| RGB111110F | R11G11B10, Float
+| RGB9E5F | R9G9B9E5, Float, Shared Exponent |
+| PVRTC2[^4] | PVRTC 1 4bpp RGB, Unorm
+| PVRTC4[^4] | PVRTC 1 2bpp RGBA, Unorm
+| PVRTC2a[^4] | PVRTC 1 2bpp RGBA, Unorm
+| PVRTC4a[^4] | PVRTC 1 4bpp RGBA, Unorm      
+| ATC_RGB[^4] | ATC RGB, Unorm
+| ATC_RGB1A[^4] | ATC Explicit Alpha, Unorm
+| ATC_RGBA[^4] | ATC Interpolated Alpha, Unorm
+| ETC1_RGB[^4] | ETC1 RGB, Unorm
+| ETC2_RGB[^4] | ETC2 RGB, Unorm
+| ETC2_RGB1A[^4] | ETC2 R8G8B8A1, Unorm
+| ETC2_RGBA[^4] | ETC2 EAC RGBA, Unorm
+| ETC2_R[^4] | ETC2 EAC R11, Unorm
+| ETC2_RG[^4] | ETC2 EAC RG11, Unorm
+| ASTC_RGBA_4x4[^3] | ASTC 4x4, Unorm?
+| FrontBuffer | B8G8R8X8, Unorm[^1] | Used for rendering only.
 
-<a name="footnote1">1</a>: The output depends on the D3DTX's surface gamma value.
-<a name="footnote2">2</a>: BC means Block Compression, which are basically image compression algorithms. They are **lossy**.
-<a name="footnote3">3</a>: Used in Xbox 360 games. (No texture found yet.)
-<a name="footnote4">4</a>: Used in iOS games.
-<a name="footnote5">5</a>: Used is Android games.
+[^1]: Supports Linear and sRGB color spaces.
+[^2]: BC means Block Compression, which are basically image compression algorithms. They are **lossy**.
+[^3]: Used in Xbox 360 games. (No texture found yet.)
+[^4]: Used in iOS games.
+[^5]: Used is Android games.
 
 | Telltale Surface Gamma | Color Space |
 | --- | --- | 
