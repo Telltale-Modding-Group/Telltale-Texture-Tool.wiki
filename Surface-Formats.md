@@ -70,9 +70,13 @@ More information about different types of textures can be found [here](https://g
 | FrontBuffer | B8G8R8X8, Unorm[^1] | Used for rendering only.
 
 [^1]: Supports Linear and sRGB color spaces.
+
 [^2]: BC means Block Compression, which are basically image compression algorithms. They are **lossy**.
+
 [^3]: Used in Xbox 360 games. (No texture found yet.)
+
 [^4]: Used in iOS games.
+
 [^5]: Used is Android games.
 
 | Telltale Surface Gamma | Color Space |
