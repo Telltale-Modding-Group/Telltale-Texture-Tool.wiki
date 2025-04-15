@@ -20,12 +20,15 @@ This is the home page containing all sections with information regarding the Tel
 
 ---
 
-### Outdated Articles and Tutorials
-**[Application Guide](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Application-Guide)**
-**[Reporting issues/bugs](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Reporting-an-Issue-or-Bug)**
+### **Outdated** Articles and Tutorials
+**[Application Guide (Outdated)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Application-Guide)**
 
-1. **[How to make a Texture Mod (Prelude)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Prelude))**
-2. **[How to make a Texture Mod (Part 1)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-1))**
-3. **[How to make a Texture Mod (Part 2)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))**
+**[Reporting issues/bugs (Outdated)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BHelp%5D-Reporting-an-Issue-or-Bug)**
 
-For The Walking Dead Season 1 (2012) and older games texture editing check out [this tutorial.](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-The-Walking-Dead-Season-1-(and-older-games)-Texture-Editing-Tutorial)
+1. **[How to make a Texture Mod (Prelude) (Outdated)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Prelude))**
+2. **[How to make a Texture Mod (Part 1) (Outdated)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-1))**
+3. **[How to make a Texture Mod (Part 2) (Outdated)](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-How-to-make-a-Texture-Mod-(Part-2))**
+
+(Outdated) For The Walking Dead Season 1 (2012) and older games texture editing, [this](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/%5BTutorial%5D-The-Walking-Dead-Season-1-(and-older-games)-Texture-Editing-Tutorial) was the older the method of doing it. 
+
+---
