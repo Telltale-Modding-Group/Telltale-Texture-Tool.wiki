@@ -5,20 +5,21 @@ Many people know that images are usually stored in `RGB` or `RGBA` format. While
 
 This article has a table containing useful information regarding the surface formats used in Telltale Tool games.
 
-Telltale surface formats have their equivalent **OpenGL formats** for games newer than `The Walking Dead`. For older ones, they directly use the ones from the original container (XENOS, Xbox 360 for example). If you are unsure in which format to save, stick to `RGBA8` or `BC` formats. The following table has information regarding all Telltale surface formats and their usage.
+Telltale surface formats have their equivalent **OpenGL formats** for games newer than `The Walking Dead`. For older ones, they directly use the ones from the original container (XENOS, Xbox 360 for example, D3DFORMAT for PC games). If you are unsure in which format to save, stick to `RGBA8` or `BC` formats. The following table has information regarding all Telltale surface formats and their usage.
 
 Softwares such as `Paint.NET`, `GIMP`, `NVIDIA Texture Tool` or `DirectX SDK (2010)` have labeled their options well enough. The download links are [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/Prelude#what-software-do-i-need-to-edit-d3dtx). `Paint.NET` or `GIMP` will be more than enough.
 More information about different types of textures can be found [here](https://github.com/Telltale-Modding-Group/Telltale-Texture-Tool/wiki/General-D3DTX-Information#what-types-of-textures-usually-exist).
+
 
 | Telltale Surface Format | Equivalent Format | Notes 
 | ----------------------- | ----------- | -----------  
 | RGBA8 | R8G8B8A8, Unorm[^1]| <ul><li>Used for **diffuse** textures.</li><li>Use this save option if you do not want to lose quality.</li></ul> | 
 | ARGB8 | R8G8B8A8, Unorm[^1] | <ul><li>Used for **diffuse** textures.</li></li><li>Use this save option if you do not want to lose quality.</li></ul> |
-| BC1[^2] | BC1, Unorm[^1] |<ul><li>Used for **diffuse** textures **without alpha/transparency**.</li><li>Use this save option if you want your texture compressed.</li><li>Also known as **DXT1**.</li></ul>
-| BC2[^2] | BC2, Unorm[^1] |<ul><li>Used for textures **with alpha/transparency**.</li><li>Use this save option if you want your texture **compressed**.</li><li>Also known as **DXT2** (pre-multiplied alpha) or **DXT3**.</li></ul>
-| BC3[^2] | BC3, Unorm[^1] |<ul><li>Used for various textures **with alpha/transparency**.</li><li>Use this save option if you want your texture **compressed**.</li><li>Also known as **DXT4** (pre-multiplied alpha) or **DXT5**.</li></ul>
-| BC4[^2] | BC4, Unorm | <ul><li>Used for ???</li><li>Also known as **ATI1**.</li><li>Use this save option if you want your texture **compressed**.</li></ul>
-| BC5[^2] | BC5, Unorm |<ul><li>Used for **normal maps**.</li><li>Also known as **ATI2**.<li>Use this save option if you want your texture **compressed**.</li></ul>
+| DXT1 (BC1)[^2] | BC1, Unorm[^1] |<ul><li>Used for **diffuse** textures **without alpha/transparency**.</li><li>Use this save option if you want your texture compressed.</li><li>Also known as **DXT1**.</li></ul>
+| DXT3 (BC2)[^2] | BC2, Unorm[^1] |<ul><li>Used for textures **with alpha/transparency**.</li><li>Use this save option if you want your texture **compressed**.</li><li>Also known as **DXT2** (pre-multiplied alpha) or **DXT3**.</li></ul>
+| DXT5 (BC3)[^2] | BC3, Unorm[^1] |<ul><li>Used for various textures **with alpha/transparency**.</li><li>Use this save option if you want your texture **compressed**.</li><li>Also known as **DXT4** (pre-multiplied alpha) or **DXT5**.</li></ul>
+| DXT5A (BC4)[^2] | BC4, Unorm | <ul><li>Used for ???</li><li>Also known as **ATI1**.</li><li>Use this save option if you want your texture **compressed**.</li></ul>
+| DXTN (BC5)[^2] | BC5, Unorm |<ul><li>Used for **normal maps**.</li><li>Also known as **ATI2**.<li>Use this save option if you want your texture **compressed**.</li></ul>
 | BC6[^2] | BC6H, UF16 | <ul><li>Use this save option if you want your texture **compressed**.</li></ul>
 | BC7[^2] | BC7, Unorm[^1] | <ul><li>Use this save option if you want your texture **compressed**.</li></ul>
 | ARGB16 | R16B16G16A16, Unorm |  <ul><li>Used for big detailed textures.</li><li> Only 1 such texture has been found. **(Poker Night 2 - ui_endofdemo_items.d3dtx)**</li></ul>
@@ -62,7 +63,7 @@ More information about different types of textures can be found [here](https://g
 | ATC_RGBA[^4] | ATC Interpolated Alpha, Unorm
 | ETC1_RGB[^4] | ETC1 RGB, Unorm
 | ETC2_RGB[^4] | ETC2 RGB, Unorm
-| ETC2_RGB1A[^4] | ETC2 R8G8B8A1, Unorm
+| ETC2_RGB1A[^4] | ETC2 RGBA1, Unorm
 | ETC2_RGBA[^4] | ETC2 EAC RGBA, Unorm
 | ETC2_R[^4] | ETC2 EAC R11, Unorm
 | ETC2_RG[^4] | ETC2 EAC RG11, Unorm
